@@ -1,0 +1,64 @@
+{
+  "name": "@hanzo/theme",
+  "version": "0.1.0",
+  "description": "Canonical Hanzo Unified Desktop theme engine: Zen & Dev palettes, semantic CSS variable generator, and VS Code / Monaco workbench mapper.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.mjs"
+    },
+    "./palettes": {
+      "types": "./dist/palettes.d.ts",
+      "import": "./dist/palettes.mjs",
+      "require": "./dist/palettes.cjs",
+      "default": "./dist/palettes.mjs"
+    },
+    "./css": {
+      "types": "./dist/css.d.ts",
+      "import": "./dist/css.mjs",
+      "require": "./dist/css.cjs",
+      "default": "./dist/css.mjs"
+    },
+    "./workbench": {
+      "types": "./dist/workbench.d.ts",
+      "import": "./dist/workbench.mjs",
+      "require": "./dist/workbench.cjs",
+      "default": "./dist/workbench.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "prepublishOnly": "node ../../scripts/guard-publish.mjs",
+    "build": "tsup && tsc --emitDeclarationOnly --declaration --outDir dist && node ../../scripts/dts.mjs && node ../ui/scripts/check-exports.mjs .",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "tc": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@hanzo/tokens": "workspace:^"
+  },
+  "devDependencies": {
+    "jsdom": "catalog:",
+    "tsup": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "author": "Hanzo AI <dev@hanzo.ai>"
+}
