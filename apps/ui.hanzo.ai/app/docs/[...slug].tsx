@@ -6,7 +6,7 @@ import { Page } from '~/features/page'
 export async function generateStaticParams() {
   const { slugs } = await import('~/catalog')
   return slugs()
-    .filter((s) => s !== 'index')
+    .filter((s) => s !== 'index' && s !== 'a2ui' && s !== 'blocks')
     .map((slug) => ({ slug }))
 }
 
