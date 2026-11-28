@@ -538,7 +538,6 @@ function A2UICard({ node, dataModel, basePath, renderChild }: A2UIComponentRende
     <section
       data-slot="a2ui-card"
       data-a2ui-id={node.id}
-      className="bg-card text-card-foreground border border-border rounded-xl p-4 flex flex-col gap-3"
       style={{
         backgroundColor: 'var(--card)',
         color: 'var(--card-foreground, var(--foreground))',
@@ -599,7 +598,6 @@ function A2UIColumn({ node, basePath, renderChild }: A2UIComponentRenderProps) {
     <div
       data-slot="a2ui-column"
       data-a2ui-id={node.id}
-      className="flex flex-col min-w-0"
       style={{
         display: 'flex',
         flexDirection: 'column',
@@ -627,7 +625,6 @@ function A2UIRow({ node, basePath, renderChild }: A2UIComponentRenderProps) {
     <div
       data-slot="a2ui-row"
       data-a2ui-id={node.id}
-      className="flex flex-row min-w-0"
       style={{
         display: 'flex',
         flexDirection: 'row',
@@ -662,7 +659,6 @@ function A2UIList({ node, dataModel, basePath, renderChild }: A2UIComponentRende
         data-slot="a2ui-list"
         data-a2ui-id={node.id}
         role="list"
-        className="flex min-w-0"
         style={{
           display: 'flex',
           flexDirection: direction,
@@ -689,7 +685,6 @@ function A2UIList({ node, dataModel, basePath, renderChild }: A2UIComponentRende
       data-slot="a2ui-list"
       data-a2ui-id={node.id}
       role="list"
-      className="flex min-w-0"
       style={{
         display: 'flex',
         flexDirection: direction,
@@ -960,7 +955,6 @@ function A2UIDivider({ node }: A2UIComponentRenderProps) {
       data-slot="a2ui-divider"
       data-a2ui-id={node.id}
       aria-orientation={vertical ? 'vertical' : 'horizontal'}
-      className="border-border"
       style={
         vertical
           ? {
