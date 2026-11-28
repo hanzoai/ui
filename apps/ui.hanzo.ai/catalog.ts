@@ -23,7 +23,7 @@ const root = join(process.cwd(), '..', '..')
 const src = join(root, 'pkg', 'ui', 'src')
 export const docsDir = join(process.cwd(), 'data', 'docs')
 
-export type Group = 'ui' | 'product' | 'chat' | 'agents' | 'settings' | 'catalog' | 'blocks'
+export type Group = 'ui' | 'product' | 'chat' | 'agents' | 'a2ui' | 'settings' | 'catalog' | 'blocks'
 export type Member = { name: string; type: boolean }
 export type Entry = { name: string; title: string; members: Member[] }
 export type Example = { name: string; title: string; description: string; source: string }
@@ -61,6 +61,14 @@ const GROUPS: Record<Group, { title: string; blurb: string; source: string; exam
     examples: join(process.cwd(), 'examples', 'agents'),
     route: '/agents',
     path: '/agents',
+  },
+  a2ui: {
+    title: 'A2UI',
+    blurb: 'Native Google A2UI 1.0 surfaces — JSONL protocol, 19-component catalog, live workbench, and @hanzo/ui TSX codegen.',
+    source: join(src, 'a2ui'),
+    examples: join(process.cwd(), 'examples', 'a2ui'),
+    route: '/a2ui',
+    path: '/a2ui',
   },
   settings: {
     title: 'Settings',
@@ -156,6 +164,7 @@ const ORDER = [
   'grid',
   'blocks',
   'charts',
+  'a2ui',
   'branding',
   'testing',
   'changelog',

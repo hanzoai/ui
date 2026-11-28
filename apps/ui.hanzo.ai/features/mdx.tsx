@@ -14,6 +14,7 @@ import {
   XStack,
   YStack as UIYStack,
 } from '@hanzo/ui'
+import { A2UISurface, A2UIWorkbench } from '@hanzo/ui/a2ui'
 import { Content } from '@hanzo/ui/blocks'
 import { Cell, Grid } from '@hanzo/ui/grid'
 import { BarChart, BarRows, Donut, LineChart, Sparkline } from '@hanzo/ui/product'
@@ -23,6 +24,7 @@ import { Link } from 'one'
 import type { ComponentProps, ComponentType, ReactNode } from 'react'
 
 import { brand } from '~/brand'
+import { InteractiveWorkbench as A2UIShowcase } from '~/examples/a2ui/A2UISurface'
 import { Blocks as ProseBlocks } from '~/examples/prose'
 
 /**
@@ -94,6 +96,9 @@ export const components: Record<string, ComponentType<any>> = {
   hr: () => <Separator />,
   Preview,
   Tile,
+  A2UISurface,
+  A2UIWorkbench,
+  A2UIShowcase,
   Grid,
   Cell,
   Content,

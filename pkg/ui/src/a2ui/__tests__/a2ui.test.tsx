@@ -7,9 +7,11 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import {
   A2UISurface,
+  A2UIWorkbench,
   A2UI_CATALOG_DESCRIPTION,
   HANZO_A2UI_CATALOG_ID,
   HANZO_A2UI_SYSTEM_PROMPT,
+  compileA2UIToJSX,
   deletePointer,
   extractA2UIBlocks,
   formatA2UIActionMessage,
@@ -24,6 +26,7 @@ import {
   type A2UIComponentRenderProps,
   type A2UIMessage,
 } from '../index'
+import { compileA2UIToJSX as compileFromProtocol } from '../protocol'
 
 declare global {
   // eslint-disable-next-line no-var
@@ -720,5 +723,289 @@ describe('A2UISurface interactive rendering', () => {
       window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
     })
     expect(host.querySelector('[role="dialog"]')).toBeNull()
+  })
+})
+
+// ── 7. Deterministic A2UI -> @hanzo/ui TSX Codegen ───────────────────────────
+
+describe('compileA2UIToJSX codegen', () => {
+  it('exports the same compiler from both @hanzo/ui/a2ui and @hanzo/ui/a2ui/protocol', () => {
+    expect(compileA2UIToJSX).toBe(compileFromProtocol)
+  })
+
+  it('compiles all 19 catalog components cleanly with @hanzo/ui imports, @path bindings, and zero-trust onAction', () => {
+    const surfaces = parseA2UI({
+      version: 'v1.0',
+      createSurface: {
+        surfaceId: 'deploy-config',
+        catalogId: HANZO_A2UI_CATALOG_ID,
+        root: 'card',
+        dataModel: {
+          service: 'api-gateway',
+          deployDate: '2026-12-01',
+          canary: true,
+          autoRollback: true,
+          region: 'us-west',
+          replicas: 4,
+          progress: 82,
+          items: [{ name: 'node-1' }, { name: 'node-2' }],
+          internalSecret: 'never-dispatched',
+        },
+        components: [
+          {
+            id: 'card',
+            component: 'Card',
+            title: 'Deploy Control',
+            subtitle: 'Zero-trust release form',
+            children: ['col'],
+          },
+          {
+            id: 'col',
+            component: 'Column',
+            children: [
+              'row',
+              'div',
+              'img',
+              'prog',
+              'tabs',
+              'modal',
+              'serviceField',
+              'dateField',
+              'canaryCheck',
+              'rollbackSwitch',
+              'regionPicker',
+              'replicasSlider',
+              'list',
+              'submitBtn',
+            ],
+          },
+          { id: 'row', component: 'Row', children: ['icon', 'heading', 'badge'] },
+          { id: 'icon', component: 'Icon', name: 'rocket' },
+          { id: 'heading', component: 'Text', text: { '@path': '/service' }, usageHint: 'h3' },
+          { id: 'badge', component: 'Badge', text: 'Ready', variant: 'secondary' },
+          { id: 'div', component: 'Divider' },
+          { id: 'img', component: 'Image', url: 'https://ui.hanzo.ai/og.png', alt: 'Preview' },
+          { id: 'prog', component: 'Progress', label: 'Rollout', value: { '@path': '/progress' }, max: 100 },
+          {
+            id: 'tabs',
+            component: 'Tabs',
+            tabItems: [
+              { value: 'overview', title: 'Overview', child: 'tabBody1' },
+              { value: 'checks', title: 'Checks', child: 'tabBody2' },
+            ],
+          },
+          { id: 'tabBody1', component: 'Text', text: 'All health checks nominal.' },
+          { id: 'tabBody2', component: 'Text', text: 'Zero regressions.' },
+          {
+            id: 'modal',
+            component: 'Modal',
+            title: 'Release Notes',
+            entryPointChild: 'modalTrigger',
+            contentChild: 'modalText',
+          },
+          { id: 'modalTrigger', component: 'Button', label: 'Inspect Notes', variant: 'ghost' },
+          { id: 'modalText', component: 'Text', text: 'Verified commit SHA.' },
+          { id: 'serviceField', component: 'TextField', label: 'Service', value: { '@path': '/service' } },
+          { id: 'dateField', component: 'DateTimeInput', label: 'Window', value: { '@path': '/deployDate' } },
+          { id: 'canaryCheck', component: 'CheckBox', label: 'Canary first', value: { '@path': '/canary' } },
+          { id: 'rollbackSwitch', component: 'Switch', label: 'Auto-rollback', value: { '@path': '/autoRollback' } },
+          {
+            id: 'regionPicker',
+            component: 'ChoicePicker',
+            label: 'Region',
+            value: { '@path': '/region' },
+            options: [
+              { value: 'us-west', label: 'US West' },
+              { value: 'eu-central', label: 'EU Central' },
+            ],
+          },
+          {
+            id: 'replicasSlider',
+            component: 'Slider',
+            label: 'Replicas',
+            min: 1,
+            max: 16,
+            step: 1,
+            value: { '@path': '/replicas' },
+          },
+          { id: 'list', component: 'List', children: { template: { componentId: 'listItem', path: '/items' } } },
+          { id: 'listItem', component: 'Text', text: { '@path': 'name' } },
+          {
+            id: 'submitBtn',
+            component: 'Button',
+            label: 'Schedule Deploy',
+            primary: true,
+            action: {
+              event: {
+                name: 'schedule_deploy',
+                context: {
+                  service: { '@path': '/service' },
+                  region: { '@path': '/region' },
+                  replicas: { '@path': '/replicas' },
+                },
+              },
+            },
+          },
+        ],
+      },
+    })
+
+    const tsx = compileA2UIToJSX(surfaces[0]!, { componentName: 'DeployControlSurface' })
+    expect(tsx).toContain("from '@hanzo/ui'")
+    expect(tsx).toContain("from '@hanzo/ui/a2ui/protocol'")
+    expect(tsx).toContain('export function DeployControlSurface(')
+    expect(tsx).toContain('useState<Record<string, unknown>>')
+    for (const sym of [
+      'Badge',
+      'Button',
+      'Card',
+      'Checkbox',
+      'Input',
+      'Label',
+      'Progress',
+      'Separator',
+      'Slider',
+      'Switch',
+      'Tabs',
+      'Text',
+      'XStack',
+      'YStack',
+    ]) {
+      expect(tsx).toContain(sym)
+    }
+    expect(tsx).toContain('setPath(prev, "/service", next)')
+    expect(tsx).toContain('setPath(prev, "/canary", Boolean(next))')
+    expect(tsx).toContain('setPath(prev, "/autoRollback", Boolean(next))')
+    expect(tsx).toContain('name: "schedule_deploy"')
+    expect(tsx).toContain('"service": getPath(data, "/service")')
+    // Zero-trust: undeclared internalSecret is NOT in the action context
+    expect(tsx).not.toContain('getPath(data, "/internalSecret")')
+  })
+
+  it('escapes adversarial strings and sanitizes componentName with zero injection', () => {
+    const surfaces = parseA2UI({
+      version: 'v1.0',
+      createSurface: {
+        surfaceId: 'evil-id',
+        root: 'root',
+        components: [
+          {
+            id: 'root',
+            component: 'Column',
+            children: ['txt', 'img'],
+          },
+          {
+            id: 'txt',
+            component: 'Text',
+            text: '</script>{"} />{alert(1)}',
+          },
+          {
+            id: 'img',
+            component: 'Image',
+            url: 'javascript:alert(1)',
+            alt: 'bad',
+          },
+        ],
+      },
+    })
+
+    const tsx = compileA2UIToJSX(surfaces[0]!, { componentName: '123; alert(1); // evil' })
+    expect(tsx).toContain('export function Surface123Alert1Evil(')
+    expect(tsx).not.toContain('</script>')
+    expect(tsx).toContain('\\u003c/script\\u003e')
+    expect(tsx).not.toContain('javascript:alert(1)')
+    expect(tsx).toContain('Image omitted: unsafe URL')
+  })
+})
+
+// ── 8. Interactive A2UIWorkbench ─────────────────────────────────────────────
+
+describe('A2UIWorkbench', () => {
+  const samplePayload = JSON.stringify(
+    {
+      version: 'v1.0',
+      createSurface: {
+        surfaceId: 'wb-release',
+        catalogId: HANZO_A2UI_CATALOG_ID,
+        root: 'card',
+        dataModel: {
+          tag: 'v8.35.1',
+          channel: 'stable',
+          privateSigningKey: 'kms://never-send',
+        },
+        components: [
+          { id: 'card', component: 'Card', title: 'Release Workbench', children: ['field', 'goBtn'] },
+          { id: 'field', component: 'TextField', label: 'Tag', value: { '@path': '/tag' } },
+          {
+            id: 'goBtn',
+            component: 'Button',
+            label: 'Ship Release',
+            primary: true,
+            action: {
+              event: {
+                name: 'ship_release',
+                context: { tag: { '@path': '/tag' } },
+              },
+            },
+          },
+        ],
+      },
+    },
+    null,
+    2,
+  )
+
+  it('switches Preview / A2UI JSON / @hanzo/ui TSX tabs, edits live, fires zero-trust actions, saves, and resets', () => {
+    const onAction = vi.fn()
+    const onSave = vi.fn()
+    mount(
+      <A2UIWorkbench
+        title="Release Scheduler"
+        initialPayload={samplePayload}
+        onAction={onAction}
+        onSave={onSave}
+      />,
+    )
+
+    // Preview tab renders live surface & dispatches scoped action
+    const shipBtn = host.querySelector<HTMLButtonElement>('[data-a2ui-id="goBtn"]')!
+    expect(shipBtn).toBeTruthy()
+    act(() => shipBtn.click())
+
+    expect(onAction).toHaveBeenCalledTimes(1)
+    expect(onAction.mock.calls[0]![0]).toMatchObject({
+      surfaceId: 'wb-release',
+      name: 'ship_release',
+      context: { tag: 'v8.35.1' },
+    })
+    const eventJson = host.querySelector('[data-slot="a2ui-workbench-event-json"]')?.textContent ?? ''
+    expect(eventJson).toContain('"ship_release"')
+    expect(eventJson).toContain('"v8.35.1"')
+    expect(eventJson).not.toContain('kms://never-send')
+
+    // Switch to @hanzo/ui TSX tab
+    const tsxTab = host.querySelector<HTMLButtonElement>('[data-slot="a2ui-workbench-tab-tsx"]')!
+    act(() => tsxTab.click())
+    const tsxCode = host.querySelector('[data-slot="a2ui-workbench-tsx-code"]')?.textContent ?? ''
+    expect(tsxCode).toContain("from '@hanzo/ui'")
+    expect(tsxCode).toContain('export function ReleaseScheduler(')
+
+    // Save passes payload + compiled TSX
+    const saveBtn = host.querySelector<HTMLButtonElement>('[data-slot="a2ui-workbench-save"]')!
+    act(() => saveBtn.click())
+    expect(onSave).toHaveBeenCalledTimes(1)
+    expect(onSave.mock.calls[0]![1]).toContain('export function ReleaseScheduler(')
+
+    // Switch to JSON tab, introduce syntax error, see diagnostic banner, then Reset
+    const jsonTab = host.querySelector<HTMLButtonElement>('[data-slot="a2ui-workbench-tab-json"]')!
+    act(() => jsonTab.click())
+    const textarea = host.querySelector<HTMLTextAreaElement>('[data-slot="a2ui-workbench-textarea"]')!
+    setNativeInputValue(textarea, '{broken json')
+    expect(host.querySelector('[data-slot="a2ui-workbench-error"]')?.textContent).toContain('Parse error')
+
+    const resetBtn = host.querySelector<HTMLButtonElement>('[data-slot="a2ui-workbench-reset"]')!
+    act(() => resetBtn.click())
+    expect(host.querySelector('[data-slot="a2ui-workbench-error"]')).toBeNull()
+    expect(host.querySelector<HTMLTextAreaElement>('[data-slot="a2ui-workbench-textarea"]')?.value).toBe(samplePayload)
   })
 })

@@ -76,3 +76,14 @@ export {
   type A2UIActionSummaryProps,
   type A2UISurfaceProps,
 } from './A2UISurface'
+
+export {
+  compileA2UIToJSX,
+  type CompileA2UIToJSXOptions,
+} from './codegen'
+
+export {
+  A2UIWorkbench,
+  type A2UIWorkbenchProps,
+  type A2UIWorkbenchTab,
+} from './workbench'

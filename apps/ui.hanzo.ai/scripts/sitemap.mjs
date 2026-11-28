@@ -38,7 +38,7 @@ const paths = new Set(['/'])
 for (const slug of mdx(join(app, 'data/docs'))) {
   paths.add(slug === 'index' ? '/docs' : `/docs/${slug}`)
 }
-const groups = ['ui', 'blocks', 'product', 'chat', 'agents', 'settings', 'catalog']
+const groups = ['ui', 'blocks', 'product', 'chat', 'agents', 'a2ui', 'settings', 'catalog']
 for (const group of groups) {
   paths.add(`/${group}`)
   const dir = group === 'ui' ? join(app, 'examples') : join(app, 'examples', group)
