@@ -310,7 +310,7 @@ describe('first paint', () => {
       // Explicit light choice stored by user wins over ZEN_DARK_DEFAULT on next load
       g.document = realDoc
       apply({ theme: 'light' }, realDoc.documentElement, { store })
-      const lightHtml = realDoc.createElement('html')
+      const lightHtml = document.createElement('html')
       g.document = { documentElement: lightHtml }
       // eslint-disable-next-line no-eval
       ;(0, eval)(bootScript({ base: ZEN_DARK_DEFAULT }))

@@ -411,7 +411,7 @@ export function A2UIWorkbench({
                 fontWeight: 500,
                 fontFamily: FONT_SANS,
                 cursor: 'pointer',
-                textAlign: 'left',
+                textAlign: 'start',
               }}
             >
               <span>
