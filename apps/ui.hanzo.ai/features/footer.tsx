@@ -38,6 +38,7 @@ export function Footer() {
           <FootLink href={local('/product')}>{t('Product')}</FootLink>
           <FootLink href={local('/chat')}>{t('Chat')}</FootLink>
           <FootLink href={local('/agents')}>{t('Agents')}</FootLink>
+          <FootLink href={local('/a2ui')}>A2UI</FootLink>
           <FootLink href={local('/settings')}>{t('Settings')}</FootLink>
           <FootLink href={local('/catalog')}>{t('Catalog')}</FootLink>
         </Column>

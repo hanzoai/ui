@@ -84,14 +84,16 @@ children — see [Grid](/docs/grid).
 | `@hanzo/ui` | The component API — every primitive, the stacks, the type scale, and `Hanzo`. |
 | `@hanzo/ui/product` | The app layer: charts, page chrome, status tags, detail panes, the theme toggle. |
 | `@hanzo/ui/blocks` | Content as data, and the renderers that draw it. |
+| `@hanzo/ui/a2ui` | Native Google A2UI 1.0 renderer (`A2UISurface`, `A2UIWorkbench`), 19-component Basic Catalog, and `@hanzo/ui` TSX codegen — see [A2UI 1.0](/docs/a2ui). |
+| `@hanzo/ui/a2ui/protocol` | Pure TypeScript A2UI 1.0 parser, RFC 6901 JSON Pointer engine, safe `@call` evaluator, zero-trust action resolver, and `compileA2UIToJSX` (zero React/DOM deps). |
 | `@hanzo/ui/grid` | `Grid` and `Cell`, web only. |
 | `@hanzo/ui/product/pure` | The rules the product layer runs on, with no component attached. |
 | `@hanzo/ui/css` | `substitute`, for tests a DOM without a cascade cannot answer. |
 | `@hanzo/ui/next` | The Next wrapper that sets the web aliases for both bundlers. |
 
 The catalog pages on this site — [Components](/ui), [Blocks](/blocks),
-[Product](/product) — are read from the package itself: each one renders a
-module's examples beside their source and quotes its types.
+[Product](/product), [A2UI](/a2ui) — are read from the package itself: each one
+renders a module's examples beside their source and quotes its types.
 
 ## Questions
 

@@ -1,6 +1,6 @@
 {
   "name": "@hanzo/theme",
-  "version": "0.1.0",
+  "version": "0.7.0",
   "description": "Canonical theme palettes, dynamic design tokens, appearance engine, and zero-FOUC pre-paint script for every Hanzo surface.",
   "type": "module",
   "main": "./dist/index.cjs",

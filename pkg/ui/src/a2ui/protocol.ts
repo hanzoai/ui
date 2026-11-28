@@ -1405,3 +1405,5 @@ export function validateSurface(
 
   return { valid, fieldErrors }
 }
+
+export { compileA2UIToJSX, type CompileA2UIToJSXOptions } from './codegen'

@@ -358,6 +358,1077 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/"/>
   </url>
   <url>
+    <loc>https://ui.hanzo.ai/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/es/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/fr/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/de/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/it/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/pt-BR/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ru/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/tr/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ar/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/hi/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/id/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/vi/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/th/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ja/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ko/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-CN/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-TW/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/es/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/fr/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/de/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/it/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ru/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/tr/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ar/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/hi/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/id/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/vi/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/th/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ja/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ko/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/A2UISurface"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/A2UISurface"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/es/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/fr/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/de/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/it/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/pt-BR/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ru/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/tr/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ar/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/hi/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/id/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/vi/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/th/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ja/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ko/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-CN/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-TW/a2ui/workbench</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/a2ui/workbench"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/a2ui/workbench"/>
+  </url>
+  <url>
     <loc>https://ui.hanzo.ai/agents</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/agents"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/agents"/>
@@ -7496,6 +8567,363 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/es/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/fr/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/de/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/it/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/pt-BR/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ru/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/tr/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ar/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/hi/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/id/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/vi/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/th/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ja/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/ko/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-CN/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
+  </url>
+  <url>
+    <loc>https://ui.hanzo.ai/zh-TW/docs/a2ui</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.hanzo.ai/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ui.hanzo.ai/es/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.hanzo.ai/fr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ui.hanzo.ai/de/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ui.hanzo.ai/it/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ui.hanzo.ai/pt-BR/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ui.hanzo.ai/ru/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ui.hanzo.ai/tr/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ui.hanzo.ai/ar/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ui.hanzo.ai/hi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ui.hanzo.ai/id/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ui.hanzo.ai/vi/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ui.hanzo.ai/th/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ui.hanzo.ai/ja/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ui.hanzo.ai/ko/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ui.hanzo.ai/zh-CN/docs/a2ui"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://ui.hanzo.ai/zh-TW/docs/a2ui"/>
   </url>
   <url>
     <loc>https://ui.hanzo.ai/docs/about</loc>
