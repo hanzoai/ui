@@ -1,6 +1,6 @@
 {
   "name": "@hanzo/ui",
-  "version": "8.34.2",
+  "version": "8.35.0",
   "type": "module",
   "description": "Hanzo UI \u2014 the one canonical Hanzo component library, on @hanzo/gui + @hanzo/design. ONE substrate: every component renders through @hanzo/gui primitives, so the same import works on web, native (expo) and desktop (Tauri). Self-contained (theme.css), presentational, host-agnostic, clean-room.",
   "exports": {
@@ -74,6 +74,18 @@
       "import": "./dist/chat/pure.js",
       "require": "./dist/chat/pure.cjs",
       "default": "./dist/chat/pure.js"
+    },
+    "./a2ui": {
+      "types": "./dist/a2ui/index.d.ts",
+      "import": "./dist/a2ui/index.js",
+      "require": "./dist/a2ui/index.cjs",
+      "default": "./dist/a2ui/index.js"
+    },
+    "./a2ui/protocol": {
+      "types": "./dist/a2ui/protocol.d.ts",
+      "import": "./dist/a2ui/protocol.js",
+      "require": "./dist/a2ui/protocol.cjs",
+      "default": "./dist/a2ui/protocol.js"
     },
     "./core": {
       "types": "./dist/core/index.d.ts",
