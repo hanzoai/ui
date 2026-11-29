@@ -47,3 +47,6 @@ export function iconComponentOr(key: string, fallbackKey = "Box"): IconComponent
   if (!icon) throw new Error(`@hanzo/products/icons: neither "${key}" nor fallback "${fallbackKey}" exists`)
   return icon
 }
+
+// ── 99 First-Party Application Icons (HIP-0504) ─────────────────────────────
+export * from "./app-icons"
