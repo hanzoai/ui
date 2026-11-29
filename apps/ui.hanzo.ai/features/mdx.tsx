@@ -93,6 +93,11 @@ export const components: Record<string, ComponentType<any>> = {
   pre: ({ children }: ComponentProps<'pre'>) => <>{children}</>,
   code: ({ html, title, children }: ComponentProps<'code'> & { html?: string }) =>
     html === undefined ? <code>{children}</code> : <Code html={html} title={title} />,
+  table: ({ children, ...props }: ComponentProps<'table'>) => (
+    <div style={{ width: '100%', overflowX: 'auto' }}>
+      <table {...props}>{children}</table>
+    </div>
+  ),
   hr: () => <Separator />,
   Preview,
   Tile,

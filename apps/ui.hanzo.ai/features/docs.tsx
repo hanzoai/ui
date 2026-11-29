@@ -1,11 +1,12 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Accordion, H4, Input, Paragraph, SizableText, Text, View, XStack, YStack } from '@hanzo/gui'
 import { useTranslate } from '@hanzo/ui'
-import { ChevronDown } from '@hanzogui/lucide-icons-2'
+import { ChevronDown, Github } from '@hanzogui/lucide-icons-2'
+import { brand } from '~/brand'
 import type { Href } from 'one'
 import { Link, usePathname } from 'one'
 
-import { useBarePath, useLocalHref } from './locale'
+import { LanguageSwitch, LocaleLink, useBarePath, useLocalHref } from './locale'
 
 export type Item = { name: string; title: string; href: string }
 export type Section = { title: string; items: Item[] }
@@ -139,6 +140,14 @@ function Sidebar({ sections }: { sections: Section[] }) {
         pr: '$3',
       }}
     >
+      <XStack display="flex" $sm={{ display: 'none' }} items="center" justify="space-between" pl="$3" gap="$2">
+        <LanguageSwitch />
+        <LocaleLink href={brand.github} target="_blank" aria-label={t('GitHub')} style={{ textDecorationLine: 'none' }}>
+          <XStack width={36} height={36} items="center" justify="center" rounded="$10" opacity={0.8} hoverStyle={{ opacity: 1, bg: '$color2' }}>
+            <Github size={18} />
+          </XStack>
+        </LocaleLink>
+      </XStack>
       <Input id={FILTER} value={query} onChangeText={setQuery} placeholder={t('Filter')} aria-label={t('Filter the catalog')} size="$3" ml="$3" fontFamily="$mono" />
       <Accordion type="multiple" value={q ? shown.map((s) => s.title) : opened} onValueChange={setOpened}>
         {shown.map((s) => (
