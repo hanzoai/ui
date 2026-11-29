@@ -27,6 +27,9 @@ export const EVENTS = {
    *  the product-specific moment is the `action` property (api_call, app_live,
    *  chat_reply), never a new event name. */
   FIRST_ACTION: 'first_action',
+  /** Founders launch: the first time the app is opened after install — activation
+   *  on the app surface, distinct from FIRST_ACTION by where it happens. */
+  FIRST_APP_OPEN: 'first_app_open',
 
   // Waitlist + referral.
   WAITLIST_JOINED: 'waitlist_joined',
@@ -49,9 +52,15 @@ export const EVENTS = {
   CHECKOUT_ABANDONED: 'checkout_abandoned',
   CHECKOUT_FAILED: 'checkout_failed',
   ORDER_COMPLETED: 'order_completed',
+  /** Founders launch: the Commerce-confirmed purchase on the launch page. Same
+   *  money semantics as ORDER_COMPLETED — server-stated only. */
+  PURCHASE_COMPLETED: 'purchase_completed',
   SUBSCRIPTION_CHANGED: 'subscription_changed',
   SUBSCRIPTION_CANCELED: 'subscription_canceled',
   ORDER_REFUNDED: 'order_refunded',
+  /** Founders launch: a refund against a launch purchase. Same money semantics
+   *  as ORDER_REFUNDED. */
+  REFUND: 'refund',
   SALES_CONTACTED: 'sales_contacted',
 
   // Marketing: what the site's audiences are built from. A product, model or
@@ -59,6 +68,9 @@ export const EVENTS = {
   // ways in short of an account — the newsletter, a beta application, a research
   // access request. The page or product is a property, never part of the name.
   PRODUCT_VIEWED: 'product_viewed',
+  /** Founders launch: any page view outside the reserved $pageview path — e.g. a
+   *  launch test page. The page is a property, never part of the name. */
+  PAGE_VIEW: 'page_view',
   SEARCH_PERFORMED: 'search_performed',
   CTA_CLICKED: 'cta_clicked',
   NEWSLETTER_SUBSCRIBED: 'newsletter_subscribed',

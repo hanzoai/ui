@@ -36,6 +36,9 @@ export const PLATFORMS: Readonly<Record<string, Platforms>> = {
   signup_submitted: { standard: 'lead' },
   signup_completed: { standard: 'signup' },
   login_completed: { standard: 'login' },
+  page_view: { standard: 'page_view' },
+  purchase_completed: { standard: 'purchase', money: true },
+  refund: { money: true },
 
   // ── Commerce ───────────────────────────────────────────────────
   pricing_viewed: { standard: 'view_content' },

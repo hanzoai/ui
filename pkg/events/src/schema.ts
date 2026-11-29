@@ -88,6 +88,10 @@ export const SCHEMA: Readonly<Record<string, EventSpec>> = {
       },
     },
   },
+  first_app_open: {
+    summary: 'The app was opened for the first time after install — activation on the app surface.',
+    props: NONE,
+  },
 
   // ── Waitlist and referral ────────────────────────────────────────
   waitlist_joined: { summary: 'Someone joined a waitlist.', props: NONE },
@@ -124,6 +128,17 @@ export const SCHEMA: Readonly<Record<string, EventSpec>> = {
       value: { type: 'number', doc: 'What the card was charged, in major units.' },
       currency: { type: 'string', doc: 'ISO 4217 code.' },
       plan: { type: 'string', doc: 'The plan bought.' },
+      seats: { type: 'number', doc: 'Seats bought; 1 for an individual plan.' },
+    },
+  },
+  purchase_completed: {
+    summary:
+      'Payment succeeded and the order exists. Stated by the server on payment confirmation.',
+    props: {
+      order_id: { type: 'string', doc: 'The processor reference; the browser and server copies share it.' },
+      value: { type: 'number', doc: 'What the card was charged, in major units.' },
+      currency: { type: 'string', doc: 'ISO 4217 code.' },
+      plan: { type: 'string', doc: 'The plan bought.', values: ['founders-edition'] },
       seats: { type: 'number', doc: 'Seats bought; 1 for an individual plan.' },
     },
   },
@@ -176,6 +191,10 @@ export const SCHEMA: Readonly<Record<string, EventSpec>> = {
     summary: 'An order was refunded.',
     props: { order_id: { type: 'string', doc: 'The order the refund belongs to.' } },
   },
+  refund: {
+    summary: 'An order was refunded.',
+    props: { order_id: { type: 'string', doc: 'The order the refund belongs to.' } },
+  },
   sales_contacted: {
     summary: 'The enterprise or buying-specialist form was sent.',
     props: NONE,
@@ -188,6 +207,13 @@ export const SCHEMA: Readonly<Record<string, EventSpec>> = {
       content_type: { type: 'string', doc: 'What the page is about.', values: ['product', 'model', 'category', 'service'] },
       item_id: { type: 'string', doc: 'The product slug or model id the page is for.' },
       item_name: { type: 'string', doc: 'The name the page gives it.' },
+    },
+  },
+  page_view: {
+    summary: 'A page was shown.',
+    props: {
+      page: { type: 'string', doc: 'The page or route identifier.' },
+      referrer: { type: 'string', doc: 'Where the visitor came from.' },
     },
   },
   search_performed: {
