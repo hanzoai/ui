@@ -1,9 +1,9 @@
 'use client'
 
-import { Hanzo, Badge, Button, Card, CardContent, CardHeader, CardTitle, Input } from '@hanzo/ui'
+import { Badge, Button, Card, CardContent, CardHeader, CardTitle, Hanzo, Input } from '@hanzo/ui'
 import { Cell, Grid } from '@hanzo/ui/grid'
 
-export default function Demo({ summary }) {
+export default function Demo({ summary }: { summary: string }) {
   return (
     <Hanzo theme="dark">
       <Grid cols={2}>

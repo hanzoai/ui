@@ -10,9 +10,16 @@ import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+interface PackageManifest {
+  name?: string
+  dependencies?: Record<string, string>
+  overrides?: Record<string, string>
+}
+
 const UI = dirname(dirname(fileURLToPath(import.meta.url)))
 const PKGS = dirname(UI)
-const run = (cmd, args, cwd) =>
+
+const run = (cmd: string, args: string[], cwd: string): void => {
   execFileSync(cmd, args, {
     cwd,
     stdio: 'inherit',
@@ -25,21 +32,22 @@ const run = (cmd, args, cwd) =>
       CI: '1',
     },
   })
+}
 
 /** Pack every `workspace:` sibling @hanzo/ui depends on (transitively) into `dest`. */
-function packWorkspaceDeps(dest) {
-  const byName = new Map()
+function packWorkspaceDeps(dest: string): Record<string, string> {
+  const byName = new Map<string, { dir: string; manifest: PackageManifest }>()
   for (const entry of readdirSync(PKGS, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue
     const dir = join(PKGS, entry.name)
     const pj = join(dir, 'package.json')
     if (!existsSync(pj)) continue
-    const manifest = JSON.parse(readFileSync(pj, 'utf8'))
+    const manifest = JSON.parse(readFileSync(pj, 'utf8')) as PackageManifest
     if (manifest.name) byName.set(manifest.name, { dir, manifest })
   }
-  const overrides = {}
-  const visited = new Set()
-  const visit = (manifest) => {
+  const overrides: Record<string, string> = {}
+  const visited = new Set<string>()
+  const visit = (manifest: PackageManifest): void => {
     for (const [dep, range] of Object.entries(manifest.dependencies ?? {})) {
       if (typeof range !== 'string' || !range.startsWith('workspace:') || visited.has(dep)) continue
       const sibling = byName.get(dep)
@@ -54,11 +62,11 @@ function packWorkspaceDeps(dest) {
       overrides[dep] = `file:./${tgz}`
     }
   }
-  visit(JSON.parse(readFileSync(join(UI, 'package.json'), 'utf8')))
+  visit(JSON.parse(readFileSync(join(UI, 'package.json'), 'utf8')) as PackageManifest)
   return overrides
 }
 
-function collectByExt(dir, ext, out = []) {
+function collectByExt(dir: string, ext: string, out: string[] = []): string[] {
   if (!existsSync(dir)) return out
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const full = join(dir, entry.name)
@@ -81,7 +89,7 @@ try {
   cpSync(join(UI, 'test/consumer-next'), app, { recursive: true })
   if (Object.keys(workspaceOverrides).length) {
     const manifestPath = join(app, 'package.json')
-    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
+    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8')) as PackageManifest
     manifest.overrides = { ...(manifest.overrides ?? {}), ...workspaceOverrides }
     writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`)
   }

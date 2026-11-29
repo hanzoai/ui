@@ -1,8 +1,10 @@
+import type { ReactNode } from 'react'
+
 export const metadata = {
   title: '@hanzo/ui Next static export consumer',
 }
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body>{children}</body>

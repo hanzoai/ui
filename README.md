@@ -51,14 +51,18 @@ export function App() {
 stylesheet. There is no CSS import and no generator step.
 
 For Next.js (including static exports with `output: 'export'`), wrap
-`next.config.mjs` with `@hanzo/ui/next`:
+`next.config.ts` with `@hanzo/ui/next`:
 
-```js
+```ts
 import { createRequire } from 'node:module'
 import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import type { NextConfig } from 'next'
 
-const withGui = createRequire(import.meta.url)('@hanzo/ui/next')
+const withGui = createRequire(import.meta.url)('@hanzo/ui/next') as (
+  config: NextConfig,
+  rootDir: string,
+) => NextConfig
 export default withGui({ output: 'export' }, dirname(fileURLToPath(import.meta.url)))
 ```
 

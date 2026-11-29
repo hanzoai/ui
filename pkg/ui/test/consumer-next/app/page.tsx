@@ -2,7 +2,7 @@ import { cn } from '@hanzo/ui'
 import { FONT_SANS_VAR } from '@hanzo/ui/core'
 import { pages, tone } from '@hanzo/ui/product/pure'
 import { radius } from '@hanzo/ui/tokens'
-import Demo from './demo.jsx'
+import Demo from './demo'
 
 export default function Page() {
   const className = cn('hanzo-next-root', 'px-4')
