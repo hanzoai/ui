@@ -1,7 +1,7 @@
 {
   "name": "@hanzo/products",
-  "version": "0.2.7",
-  "description": "The canonical Hanzo product catalog: one typed contract + icon/color code-maps + a commerce-backed client with a checked-in snapshot fallback. Single source of truth for console, docs, site, and pricing.",
+  "version": "0.3.0",
+  "description": "The canonical Hanzo product catalog: one typed contract + 99 first-party application icons + icon/color code-maps + a commerce-backed client with a checked-in snapshot fallback. Single source of truth for console, docs, site, and pricing.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
@@ -17,6 +17,11 @@
       "import": "./dist/icons.mjs",
       "require": "./dist/icons.js"
     },
+    "./app-icons": {
+      "types": "./dist/app-icons.d.ts",
+      "import": "./dist/app-icons.mjs",
+      "require": "./dist/app-icons.js"
+    },
     "./snapshot": "./snapshot/catalog.json"
   },
   "files": [
@@ -27,6 +32,7 @@
     "prepublishOnly": "node ../../scripts/guard-publish.mjs",
     "build": "tsup && tsc --emitDeclarationOnly --declaration --outDir dist && node ../../scripts/dts.mjs",
     "dev": "tsup --watch",
+    "generate:app-icons": "node scripts/generate-app-icons.mjs",
     "sync": "node scripts/sync.mjs",
     "test": "vitest run && node scripts/sync.mjs --check",
     "typecheck": "tsc --noEmit",

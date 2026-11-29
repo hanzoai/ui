@@ -37,3 +37,6 @@ export * from "./footer"
 export * from "./header"
 export * from "./surfaces"
 export * from "./addresses"
+
+// ── 99 First-Party Application Icons (pure SVG registry, React-free) ────────
+export * from "./app-icons-registry"

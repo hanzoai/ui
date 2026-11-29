@@ -65,8 +65,15 @@ The seed = this package's `snapshot/catalog.json` (also at `@hanzo/products/snap
   `COLOR_SWATCHES`/`swatchHex`/`defaultColorKey`/`categoryColor`, `SNAPSHOT`,
   `fetchCatalog`/`normalizeEntry`, catalog accessors (`catalogByCategory`,
   `catalogForBrand`, `resolveEntry`…), `searchCatalog`/`entryMatches`,
-  `docsServicesMeta`/`docsCoverage` (docs nav generation).
-- `@hanzo/products/icons` (React): `iconComponent`, `iconComponentOr`, `hasIcon`.
+  `docsServicesMeta`/`docsCoverage` (docs nav generation), plus the React-free
+  99 first-party app icon SVG registry (`APP_ICON_DEFS`, `APP_ICON_IDS`,
+  `APP_ICON_LIST`, `SUITE_ACCENTS`, `getAppIconSvg`, `getAppIconDef`, `hasAppIcon`).
+- `@hanzo/products/app-icons` (React, Lucide-free): `<AppIcon />` component + the
+  full 99 first-party app icon registry (HIP-0504 monochrome default, optional
+  suite tint, framed rounded-square tile, subtle Hanzo corner mark, dark/light
+  CSS custom properties). Asset generator: `node scripts/generate-app-icons.mjs`.
+- `@hanzo/products/icons` (React): `iconComponent`, `iconComponentOr`, `hasIcon`,
+  plus all re-exports from `@hanzo/products/app-icons`.
 - `@hanzo/products/snapshot`: the raw `catalog.json` (commerce seed).
 
 ## Consumers
