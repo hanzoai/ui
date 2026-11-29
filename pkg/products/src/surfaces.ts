@@ -78,7 +78,7 @@ const platform = (id: SurfaceId, label: string, href: string, blurb: string): Su
 const platformSurfaces: Surface[] = [
   platform("console", "Console", ORIGIN.console, "API keys, projects, and products."),
   platform("billing", "Billing", ORIGIN.billing, "Subscriptions, usage, and invoices."),
-  platform("account", "Account", `${ORIGIN.id}/account`, "Profile, organizations, and security."),
+  platform("account", "Account", `${ORIGIN.root}/account`, "Profile, organizations, and security."),
   platform("admin", "Admin", ORIGIN.admin, "Platform administration."),
   platform("gateway", "Gateway", `${ORIGIN.console}/gateway`, "The unified AI API gateway."),
   platform("platform", "Platform", ORIGIN.platform, "Deploy and scale services."),

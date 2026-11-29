@@ -10,9 +10,9 @@ import config from '../gui-config'
 // The site's own authorize request, as @hanzo/iam's getSigninUrl answers it: its
 // client, its callback, its state and PKCE challenge, on the issuer's authorize.
 const REQUEST =
-  'https://hanzo.id/v1/iam/oauth/authorize?client_id=hanzo-team-native&response_type=code&redirect_uri=https%3A%2F%2Fhanzo.team%2Fauth%2Fcallback&scope=openid+profile+email&state=s1&code_challenge=c1&code_challenge_method=S256'
+  'https://hanzo.ai/v1/iam/oauth/authorize?client_id=hanzo-team-native&response_type=code&redirect_uri=https%3A%2F%2Fhanzo.team%2Fauth%2Fcallback&scope=openid+profile+email&state=s1&code_challenge=c1&code_challenge_method=S256'
 const getSigninUrl = vi.fn(async () => REQUEST)
-vi.mock('@hanzo/iam/react', () => ({ useIam: () => ({ sdk: { getSigninUrl }, config: { serverUrl: 'https://hanzo.id', clientId: 'hanzo-team-native' } }) }))
+vi.mock('@hanzo/iam/react', () => ({ useIam: () => ({ sdk: { getSigninUrl }, config: { serverUrl: 'https://hanzo.ai', clientId: 'hanzo-team-native' } }) }))
 
 import { address, handoff } from './handoff'
 import { SignInPanel } from './SignInPanel'
@@ -50,7 +50,9 @@ describe('handoff', () => {
 
   it('leaves for the sign-in origin it is given, never the issuer the request names', () => {
     expect(handoff(REQUEST, { kind: 'login' }, 'https://test.hanzo.ai/').startsWith('https://test.hanzo.ai/login?')).toBe(true)
-    expect(handoff(REQUEST, { kind: 'provider', provider: 'github' })).not.toContain('hanzo.id')
+    const legacy = REQUEST.replace('https://hanzo.ai/', 'https://hanzo.id/')
+    expect(handoff(legacy, { kind: 'provider', provider: 'github' })).not.toContain('hanzo.id')
+    expect(at(handoff(legacy, { kind: 'provider', provider: 'github' })).origin).toBe('https://hanzo.ai')
   })
 
   it('reads an email as one and anything else as none', () => {

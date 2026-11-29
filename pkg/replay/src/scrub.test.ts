@@ -2,7 +2,7 @@ import { describe as group, expect, it } from 'vitest'
 import { scrubEvent } from './scrub'
 import type { eventWithTime } from './types'
 
-const CALLBACK = 'https://hanzo.id/callback?code=4%2F0AeanS0bQx7Lm&state=xyzzy123'
+const CALLBACK = 'https://hanzo.ai/callback?code=4%2F0AeanS0bQx7Lm&state=xyzzy123'
 
 function ev(type: number, data: unknown): eventWithTime {
   return { type, data, timestamp: 1 } as unknown as eventWithTime
@@ -14,7 +14,7 @@ group('scrubEvent', () => {
     const href = (e.data as { href: string }).href
     expect(href).not.toContain('4%2F0AeanS0bQx7Lm')
     expect(href).not.toContain('xyzzy123')
-    expect(href).toContain('https://hanzo.id/callback')
+    expect(href).toContain('https://hanzo.ai/callback')
     expect(href).toContain('code=[redacted]')
     expect(href).toContain('state=[redacted]')
     // the non-credential shape of the URL still reads

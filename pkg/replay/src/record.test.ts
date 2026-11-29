@@ -201,7 +201,7 @@ group('what leaves the browser (real rrweb)', () => {
   it('redacts a credential-bearing URL in the page and in the Meta event', () => {
     go('/dashboard?code=liveauthcode123&plan=pro')
     const { payload, bodies } = capture(
-      '<a href="https://hanzo.id/callback?code=anotherlivecode&state=st4te">continue</a>' +
+      '<a href="https://hanzo.ai/callback?code=anotherlivecode&state=st4te">continue</a>' +
         '<img src="https://cdn.example/i.png?access_token=tok3n">',
     )
     expect(payload).not.toContain('liveauthcode123')

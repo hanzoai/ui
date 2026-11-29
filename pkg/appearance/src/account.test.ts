@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest'
 
 import { load, save } from './account'
 
-const base = 'https://hanzo.id'
+const base = 'https://hanzo.ai'
 
 describe('the account layer', () => {
   // On IAM's own host the session IS the cookie, so requiring a bearer would mean
@@ -54,7 +54,7 @@ describe('the account layer', () => {
     vi.stubGlobal('fetch', fetchSpy)
     expect(await save({ density: 'compact' }, { base, token: 't' })).toBe(true)
     const [url, init] = fetchSpy.mock.calls[0] as unknown as [string, RequestInit]
-    expect(url).toBe('https://hanzo.id/v1/iam/preferences')
+    expect(url).toBe('https://hanzo.ai/v1/iam/preferences')
     expect(JSON.parse(init.body as string)).toEqual({ appearance: { density: 'compact' } })
     expect((init.headers as Record<string, string>).Authorization).toBe('Bearer t')
     vi.unstubAllGlobals()

@@ -22,8 +22,6 @@ export const ORIGIN = {
   console: "https://console.hanzo.ai",
   /** Subscriptions, usage, and invoices. */
   billing: "https://billing.hanzo.ai",
-  /** Identity — profile, organizations, security. */
-  id: "https://hanzo.id",
   /** Platform administration. */
   admin: "https://admin.hanzo.ai",
   /** Deploy and scale services. */

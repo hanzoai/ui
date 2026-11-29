@@ -100,11 +100,11 @@ describe('credential params in a URL', () => {
   // an OAuth callback would otherwise put a live, still-redeemable authorization
   // code on the wire once per event.
   it('redacts an OAuth code and state, which have no matchable shape', () => {
-    const out = scrubText('https://hanzo.id/callback?code=4%2F0AeanS0bQx7Lm&state=xyzzy123')
+    const out = scrubText('https://hanzo.ai/callback?code=4%2F0AeanS0bQx7Lm&state=xyzzy123')
     expect(out).not.toContain('4%2F0AeanS0bQx7Lm')
     expect(out).not.toContain('xyzzy123')
     expect(out).toContain('code=')
-    expect(out).toContain('https://hanzo.id/callback')
+    expect(out).toContain('https://hanzo.ai/callback')
   })
 
   it('redacts reset / invite / session tokens too', () => {

@@ -8,8 +8,8 @@ import type { IAM } from '@hanzo/iam'
 
 vi.mock('@hanzo/iam/react', () => ({
   useIam: () => ({
-    config: { serverUrl: 'https://hanzo.id', clientId: 'hanzo-app', redirectUri: 'https://hanzo.team/auth/callback' },
-    sdk: { getSigninUrl: async () => 'https://hanzo.id/x' },
+    config: { serverUrl: 'https://hanzo.ai', clientId: 'hanzo-app', redirectUri: 'https://hanzo.team/auth/callback' },
+    sdk: { getSigninUrl: async () => 'https://hanzo.ai/x' },
   }),
 }))
 
@@ -143,10 +143,10 @@ describe('signOut', () => {
     const assign = vi.fn()
     Object.defineProperty(window, 'location', { value: { origin: 'https://hanzo.ai', assign }, writable: true })
     const iam = { clearTokens: () => localStorage.clear() } as unknown as IAM
-    await signOut(iam, { clientId: 'hanzo-app', everywhere: true, issuer: 'https://hanzo.id/' })
+    await signOut(iam, { clientId: 'hanzo-app', everywhere: true, issuer: 'https://hanzo.ai/' })
     expect(assign).toHaveBeenCalledTimes(1)
     const left = new URL(assign.mock.calls[0]![0] as string)
-    expect(left.origin + left.pathname).toBe('https://hanzo.id/v1/iam/oauth/logout')
+    expect(left.origin + left.pathname).toBe('https://hanzo.ai/v1/iam/oauth/logout')
     expect(left.searchParams.get('client_id')).toBe('hanzo-app')
     expect(left.searchParams.get('everywhere')).toBe('true')
     expect(left.searchParams.get('post_logout_redirect_uri')).toBe('https://hanzo.ai/login?from=logout')
@@ -159,7 +159,7 @@ describe('signOut', () => {
     Object.defineProperty(window, 'location', { value: { origin: 'https://hanzo.ai', assign }, writable: true })
     const iam = { clearTokens: () => localStorage.clear() } as unknown as IAM
     await signOut(iam, { clientId: 'hanzo-app', everywhere: true })
-    await signOut(iam, { clientId: 'hanzo-app', issuer: 'https://hanzo.id' })
+    await signOut(iam, { clientId: 'hanzo-app', issuer: 'https://hanzo.ai' })
     expect(assign.mock.calls).toEqual([['/login?from=logout'], ['/login?from=logout']])
   })
 

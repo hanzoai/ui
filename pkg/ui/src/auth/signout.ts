@@ -22,10 +22,10 @@ export interface SignOutOptions {
    */
   everywhere?: boolean
   /**
-   * The issuer (the IAM config's `serverUrl`, https://hanzo.id). With
+   * The issuer (the IAM config's `serverUrl`, https://hanzo.ai). With
    * `everywhere`, the sign-out ENDS on the issuer's end-session page as a
    * top-level navigation, because a session lives on each of the issuer's
-   * sign-in origins (hanzo.id, hanzo.ai, hanzo.market) behind a host-only cookie
+   * sign-in origins (hanzo.ai, hanzo.id, hanzo.market) behind a host-only cookie
    * this page cannot reach: IAM ends the one on each origin in turn (hanzoai/iam
    * logout `nextSignout`) and the browser lands on the issuer's sign-in, which is
    * hanzo.ai/login, or on `to` when the client registered it. Without an issuer

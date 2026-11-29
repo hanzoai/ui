@@ -27,7 +27,7 @@ logs · sync/rollback.**
   `rollback`). The cd.hanzo.ai ingress peels `/v1/deploy/*` off to `cloud:8000`;
   the SPA calls it **same-origin** with `credentials: 'include'`.
 - **Auth = the `admin-console` PKCE gate** (`public/login.html`, ported verbatim
-  from the ArgoCD fork — self-contained, proven): `hanzo.id` → sets the non-httpOnly
+  from the ArgoCD fork — self-contained, proven): `hanzo.ai` → sets the non-httpOnly
   `hanzo_iam_token` cookie the cloud binary validates (`SanitizeIdentity` →
   `c.IsAdmin()`). The SPA reads that cookie for its gate; a missing/expired session
   (or an API 401/403) lands on the sign-in screen — never a fabricated row.

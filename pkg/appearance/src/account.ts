@@ -28,7 +28,7 @@ import type { Preference } from './scope'
 const MEMBER = 'appearance'
 
 export interface Account {
-  /** IAM's origin, e.g. `https://hanzo.id`. */
+  /** IAM's origin, e.g. `https://hanzo.ai`. */
   base: string
   /**
    * A bearer, for a caller on another origin; given one, no cookie is sent. Omit

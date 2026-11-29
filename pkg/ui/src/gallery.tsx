@@ -1118,7 +1118,7 @@ export const Gallery = () => (
         the server, so their rules must be in the shipped sheet like any other
         component's. Every screen of the flow is here, in each state it has. */}
     <Section name="onboarding">
-      <IamProvider config={{ serverUrl: 'https://hanzo.id', clientId: 'hanzo-gallery', redirectUri: 'https://hanzo.ai/auth/callback' }} autoInit={false}>
+      <IamProvider config={{ serverUrl: 'https://hanzo.ai', clientId: 'hanzo-gallery', redirectUri: 'https://hanzo.ai/auth/callback' }} autoInit={false}>
         <SignIn />
         <SignIn mode="signup" />
         <SignIn frame={false} />
