@@ -24,7 +24,7 @@ export function Page({ title, description, code, headings, sections }: Doc) {
           </Paragraph>
         ) : null}
       </YStack>
-      <YStack className="doc" gap="$4">
+      <YStack className="doc" gap="$4" minW={0}>
         <Body components={components} />
       </YStack>
     </Frame>

@@ -18,7 +18,7 @@ export function Header() {
   const local = useLocalHref()
   const [scrolled, setScrolled] = useState(false)
   const path = useBarePath()
-  const { setOpen, focus } = useMenu()
+  const { open, setOpen, focus } = useMenu()
 
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 30)
@@ -30,19 +30,19 @@ export function Header() {
   return (
     <XStack render="header" position="sticky" t={0} z={100} width="100%" justify="center" borderBottomWidth={1} borderColor={scrolled ? '$borderColor' : 'transparent'}>
       <YStack position="absolute" inset={0} bg="$background" opacity={scrolled ? 0.85 : 0} backdropFilter={scrolled ? 'blur(16px)' : undefined} pointerEvents="none" />
-      <XStack width="100%" maxW={WIDTH} height={HEADER} px="$4" items="center" gap="$4" position="relative">
-        <LocaleLink href="/" aria-label={t('Homepage')} style={{ textDecorationLine: 'none' }}>
+      <XStack width="100%" maxW={WIDTH} height={HEADER} px="$3" gap="$2" $sm={{ px: '$4', gap: '$4' }} items="center" position="relative" minW={0}>
+        <LocaleLink href="/" aria-label={t('Homepage')} style={{ textDecorationLine: 'none', flexShrink: 0 }}>
           <XStack items="center" gap="$2">
             <brand.mark size={22} />
-            <Text fontWeight="600" fontSize={15} color="$color12">
+            <Text fontWeight="600" fontSize={15} color="$color12" whiteSpace="nowrap">
               {brand.name}
             </Text>
           </XStack>
         </LocaleLink>
 
-        <View flex={1} />
+        <View flex={1} minW={0} />
 
-        <XStack render="nav" items="center" gap="$1" display="none" $lg={{ display: 'flex' }}>
+        <XStack render="nav" items="center" gap="$1" display="none" $xl={{ display: 'flex' }}>
           <NavLink href={local('/docs')} active={path.startsWith('/docs')}>
             {t('Docs')}
           </NavLink>
@@ -70,14 +70,18 @@ export function Header() {
           {brand.framework ? <NavLink href={brand.framework.url}>{t('Framework')}</NavLink> : null}
         </XStack>
 
-        <XStack items="center" gap="$1">
-          <LocaleLink href={brand.github} target="_blank" aria-label={t('GitHub')} style={{ textDecorationLine: 'none' }}>
-            <XStack width={36} height={36} items="center" justify="center" rounded="$10" opacity={0.8} hoverStyle={{ opacity: 1, bg: '$color2' }}>
-              <Github size={18} />
-            </XStack>
-          </LocaleLink>
+        <XStack items="center" gap="$1" shrink={0}>
+          <View display="none" $sm={{ display: 'flex' }}>
+            <LocaleLink href={brand.github} target="_blank" aria-label={t('GitHub')} style={{ textDecorationLine: 'none' }}>
+              <XStack width={36} height={36} items="center" justify="center" rounded="$10" opacity={0.8} hoverStyle={{ opacity: 1, bg: '$color2' }}>
+                <Github size={18} />
+              </XStack>
+            </LocaleLink>
+          </View>
           <ThemeToggle />
-          <LanguageSwitch />
+          <View display="none" $sm={{ display: 'flex' }}>
+            <LanguageSwitch />
+          </View>
           <TooltipSimple label={t('Search')}>
             <Button
               size="$2"
@@ -94,7 +98,7 @@ export function Header() {
           </TooltipSimple>
           <Appearance />
           <View $lg={{ display: 'none' }}>
-            <Button size="$3" circular chromeless aria-label={t('Menu')} icon={<Menu size={20} />} onPress={() => setOpen(true)} />
+            <Button size="$3" circular chromeless aria-label={t('Menu')} aria-expanded={open} icon={<Menu size={20} />} onPress={() => setOpen(!open)} />
           </View>
         </XStack>
       </XStack>
