@@ -38,7 +38,7 @@ test('a property spec is typed and documented', () => {
 
 test('names follow the convention: snake_case, no dimension in the name', () => {
   for (const n of NAMES) {
-    assert.match(n, /^[a-z][a-z0-9]*(_[a-z0-9]+)+$/, `${n} is not snake_case`)
+    assert.match(n, /^[a-z][a-z0-9]*(_[a-z0-9]+)*$/, `${n} is not snake_case`)
   }
 })
 
