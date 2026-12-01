@@ -429,9 +429,8 @@ export function Composer({
   // The row's last place: send (stop while a turn runs) once there is something
   // to send, voice mode while the draft is empty. Both stand in one box, so the
   // row never moves; the one that is not wanted fades and shrinks out.
-  // Never use a harsh pure-white `fill` background on dark surfaces: send rests
-  // on an elevated monochrome surface (`$raised`) with `$ink` arrow, and stop
-  // switches to `$bad` with high-contrast white square.
+  // Keep send and active stop on the exact same rounded circular silhouette:
+  // stop stays monochrome white (never red) with a crisp dark square glyph.
   const sending = busy || lit
   const send = (
     <Control
@@ -442,8 +441,8 @@ export function Composer({
       aria-label={t(busy ? 'Stop' : 'Send')}
       aria-disabled={!live || undefined}
       tabIndex={sending ? 0 : -1}
-      bg={busy ? '$bad' : '$raised'}
-      color={busy ? '#ffffff' : '$ink'}
+      bg={busy ? '#ffffff' : '$raised'}
+      color={busy ? '#09090b' : '$ink'}
       borderWidth={busy ? 0 : 1}
       borderColor="$borderColor"
       opacity={live ? 1 : 0.45}
@@ -457,7 +456,7 @@ export function Composer({
         else onSend()
       }}
     >
-      {busy ? <Square size={12} color="#ffffff" fill="#ffffff" /> : <ArrowUp size={GLYPH} strokeWidth={2} color="currentColor" />}
+      {busy ? <Square size={11} color="#09090b" fill="#09090b" /> : <ArrowUp size={GLYPH} strokeWidth={2} color="currentColor" />}
     </Control>
   )
   const last = (
