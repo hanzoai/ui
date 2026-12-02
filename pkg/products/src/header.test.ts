@@ -27,7 +27,7 @@ describe("HEADERS — per-property header config", () => {
 
   it("carries the spec's local nav labels per site", () => {
     const labels = (site: SiteId) => HEADERS[site].localNav.map((n) => n.label)
-    expect(labels("hanzo.ai")).toEqual(["Models", "Solutions", "Developers", "Pricing", "Enterprise"])
+    expect(labels("hanzo.ai")).toEqual(["Models", "Solutions", "Developers", "Pricing"])
     expect(labels("hanzo.chat")).toEqual(["Features", "Models", "Agents", "Download", "Pricing"])
     expect(labels("hanzo.app")).toEqual(["Community", "Features", "Templates", "Gallery", "Pricing", "Enterprise"])
     expect(labels("hanzo.team")).toEqual(["Product", "Solutions", "Integrations", "Pricing"])

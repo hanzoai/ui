@@ -55,7 +55,6 @@ export const HEADERS: Record<SiteId, SiteHeader> = {
       nav("Solutions"),
       nav("Developers", DESTINATIONS.docs),
       nav("Pricing"),
-      nav("Enterprise"),
     ],
     action: { label: "Open Chat", href: "https://hanzo.chat" },
   },
