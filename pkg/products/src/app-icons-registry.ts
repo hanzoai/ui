@@ -879,7 +879,7 @@ const RAW_SPECS: readonly RawAppIconSpec[] = [
     elements: [
       { tag: "path", d: "M4 5H9V27H4Z" },
       { tag: "path", d: "M12 5H17V27H12Z" },
-      { tag: "path", d: "M21 7L26 6L30 26L25 27Z" },
+      { tag: "path", d: "M20 7L25 6L28 26L23 27Z" },
     ],
   },
 
@@ -1519,7 +1519,7 @@ const RAW_SPECS: readonly RawAppIconSpec[] = [
     suite: "Business Operations",
     concept: "Handwritten cursive L without underline",
     elements: [
-      { tag: "path", d: "M4 20C11 16 20 8 20 4C20 1.5 14.5 3 12 8C8 15 6 23 10 26C14 29 21 26 27 21" },
+      { tag: "path", d: "M4 20C11 16 20 9 20 5C20 2.5 14.5 4 12 9C8 15 6 23 10 26C14 28 21 26 27 21" },
     ],
   },
   {
