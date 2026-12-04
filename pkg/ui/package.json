@@ -253,6 +253,12 @@
       "require": "./dist/usage.cjs",
       "default": "./dist/usage.js"
     },
+    "./telemetry": {
+      "types": "./dist/telemetry/index.d.ts",
+      "import": "./dist/telemetry/index.js",
+      "require": "./dist/telemetry/index.cjs",
+      "default": "./dist/telemetry/index.js"
+    },
     "./oss": {
       "types": "./dist/oss.d.ts",
       "import": "./dist/oss.js",

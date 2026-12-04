@@ -308,6 +308,8 @@ export { CodeEditor, type CodeEditorProps, type CodeEditorWordWrap } from './cod
 export { checkJson, formatJson, type JsonCheck, type JsonCheckOptions } from './json'
 export { JsonTree, type JsonTreeProps } from './json-tree'
 export { Grip, type GripProps, type GripSide } from './grip'
+export { Gutter, type GutterProps } from './gutter'
+export { SideProvider, useSide, useSplit, type Side, type Split, type SplitOptions } from './split'
 export { useSpan } from './span'
 export { CodeBlock, type CodeBlockDiff, type CodeBlockProps, type CodeBlockSize, type CodeBlockTheme } from './code-block'
 export { CompanyProfile, type CompanyProfileProps, type CompanyProfileTheme } from './company-profile'

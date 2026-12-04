@@ -109,3 +109,6 @@ export { config, type Conf } from './gui-config'
 // of token with. A server module (a shiki block rendered in an RSC or at build
 // time) reads the same from `@hanzo/ui/core`, which is not a client boundary.
 export { codeFace, codeInk, codeInks, codeTheme, face, syntax, type CodeInk, type CodeTheme, type CodeToken } from './code-theme'
+
+// Split-pane layout primitives promoted from @hanzo/build into @hanzo/ui.
+export { Gutter, SideProvider, useSide, useSplit, type GutterProps, type Side, type Split, type SplitOptions } from './backends/gui'
