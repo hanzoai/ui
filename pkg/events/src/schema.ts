@@ -50,7 +50,12 @@ const NONE: Readonly<Record<string, PropSpec>> = {}
 export const SCHEMA: Readonly<Record<string, EventSpec>> = {
   // ── Signup funnel ────────────────────────────────────────────────
   signup_viewed: { summary: 'The signup form was shown.', props: NONE },
-  signup_submitted: { summary: 'The signup form was submitted.', props: NONE },
+  signup_submitted: {
+    summary: 'The signup form was submitted.',
+    props: {
+      method: { type: 'string', doc: 'How the person is signing up.', values: ['email', 'github', 'google'] },
+    },
+  },
   signup_verified: { summary: 'The address on a signup was verified.', props: NONE },
   signup_completed: { summary: 'A new account exists and is usable.', props: NONE },
   login_completed: {
@@ -89,6 +94,29 @@ export const SCHEMA: Readonly<Record<string, EventSpec>> = {
     props: { plan: { type: 'string', doc: 'The plan name as the catalog spells it.' } },
   },
   order_completed: { summary: 'Payment succeeded and the order exists.', props: NONE },
+
+  // ── Onboarding ───────────────────────────────────────────────────
+  onboarding_viewed: { summary: 'The account step of onboarding was shown.', props: NONE },
+  plan_viewed: { summary: 'The plan step was shown right after an account was made.', props: NONE },
+  plan_selected: {
+    summary: 'A paid plan was chosen on the plan step.',
+    props: {
+      plan: { type: 'string', doc: 'The plan id as @hanzo/plans spells it.' },
+      interval: { type: 'string', doc: 'How the plan is billed.', values: ['month', 'year'] },
+    },
+  },
+  plan_skipped: { summary: 'The plan step was skipped and the account stays free.', props: NONE },
+  checkout_completed: {
+    summary: 'A card was charged on the host page and the plan is live.',
+    props: {
+      plan: { type: 'string', doc: 'The plan id as @hanzo/plans spells it.' },
+      interval: { type: 'string', doc: 'How the plan is billed.', values: ['month', 'year'] },
+    },
+  },
+  checkout_failed: {
+    summary: 'A card could not be charged on the host page.',
+    props: { reason: { type: 'string', doc: 'What stopped the payment, in one short phrase.' } },
+  },
 
   // ── Feature usage ────────────────────────────────────────────────
   feature_used: {

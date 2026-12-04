@@ -1,0 +1,54 @@
+/* Onboarding. It wears the host's tokens (--background, --foreground, --border,
+   --muted-foreground) and falls back to the system's colors, so it reads right
+   on a site that has set none. Import once: `@hanzo/ui/onboarding.css`. */
+.hz-onb {
+  --hz-bg: var(--background, Canvas);
+  --hz-fg: var(--foreground, CanvasText);
+  --hz-line: var(--border, color-mix(in srgb, CanvasText 18%, transparent));
+  --hz-mute: var(--muted-foreground, color-mix(in srgb, CanvasText 60%, transparent));
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--hz-fg);
+  font: inherit;
+}
+.hz-onb.hz-onb-wide { max-width: 720px; }
+.hz-onb h1 { margin: 0 0 4px; font-size: 28px; font-weight: 500; letter-spacing: -0.01em; }
+.hz-onb h2 { margin: 0; font-size: 18px; font-weight: 500; }
+.hz-onb-social { display: flex; flex-direction: column; gap: 10px; }
+.hz-onb form { display: flex; flex-direction: column; gap: 10px; }
+.hz-onb-field {
+  box-sizing: border-box; width: 100%; font: inherit; font-size: 16px; padding: 12px 14px;
+  border-radius: 12px; border: 1px solid var(--hz-line); background: var(--hz-bg); color: var(--hz-fg);
+}
+.hz-onb-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
+  font: inherit; font-size: 15px; font-weight: 500; padding: 12px 18px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--hz-line); background: transparent; color: var(--hz-fg);
+}
+.hz-onb-btn:disabled { opacity: 0.55; cursor: default; }
+.hz-onb-primary { background: var(--hz-fg); color: var(--hz-bg); border-color: var(--hz-fg); }
+.hz-onb-or { display: flex; align-items: center; gap: 12px; color: var(--hz-mute); font-size: 13px; }
+.hz-onb-or::before, .hz-onb-or::after { content: ''; flex: 1; height: 1px; background: var(--hz-line); }
+.hz-onb-note { margin: 0; font-size: 14px; line-height: 1.5; color: var(--hz-mute); }
+.hz-onb-wrong { margin: 0; font-size: 14px; color: #f87171; }
+.hz-onb-link { background: none; border: 0; padding: 0; font: inherit; color: var(--hz-fg); text-decoration: underline; cursor: pointer; }
+.hz-onb-toggle { display: inline-flex; align-self: flex-start; border: 1px solid var(--hz-line); border-radius: 999px; padding: 3px; }
+.hz-onb-toggle button { font: inherit; font-size: 14px; padding: 6px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--hz-mute); cursor: pointer; }
+.hz-onb-toggle button[aria-pressed='true'] { background: var(--hz-fg); color: var(--hz-bg); }
+.hz-onb-toggle button[aria-disabled='true'] { opacity: 0.5; cursor: default; }
+.hz-onb-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.hz-onb-plan { display: flex; flex-direction: column; gap: 10px; padding: 18px; border: 1px solid var(--hz-line); border-radius: 16px; }
+.hz-onb-plan ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--hz-mute); line-height: 1.5; flex: 1; }
+.hz-onb-price { margin: 0; font-size: 30px; font-weight: 500; }
+.hz-onb-price span { font-size: 14px; color: var(--hz-mute); font-weight: 400; }
+.hz-onb-skip {
+  align-self: center; font: inherit; font-size: 15px; font-weight: 500; padding: 12px 22px; border-radius: 999px;
+  cursor: pointer; border: 1px solid var(--hz-line); background: transparent; color: var(--hz-fg);
+}
+.hz-onb-cardbox { min-height: 92px; }

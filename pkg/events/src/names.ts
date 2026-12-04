@@ -37,6 +37,15 @@ export const EVENTS = {
   CHECKOUT_STARTED: 'checkout_started',
   ORDER_COMPLETED: 'order_completed',
 
+  // Onboarding, on the host's own page: an account, then a plan, then a card.
+  // The method, the plan and the interval are properties, never part of a name.
+  ONBOARDING_VIEWED: 'onboarding_viewed',
+  PLAN_VIEWED: 'plan_viewed',
+  PLAN_SELECTED: 'plan_selected',
+  PLAN_SKIPPED: 'plan_skipped',
+  CHECKOUT_COMPLETED: 'checkout_completed',
+  CHECKOUT_FAILED: 'checkout_failed',
+
   // Feature usage — generic + the common key surfaces across products.
   FEATURE_USED: 'feature_used',
   API_KEY_CREATED: 'api_key_created',

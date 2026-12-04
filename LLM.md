@@ -521,6 +521,42 @@ Rules these carry, each learned by building them:
 Every mounted suite runs `audit()` (`pkg/ui/test/axe.ts`: axe-core, WCAG 2.2 A/AA,
 contrast left to the browser) and asserts zero violations.
 
+### Onboarding on the host's own page — `@hanzo/ui/onboarding`
+
+`<Onboarding onDone={...} />` is the one sign-in, sign-up, plan and pay flow for
+every Hanzo site, drawn on the site's own page so nobody is sent to hanzo.id. IAM
+owns every credential: the component draws forms and calls `/v1/iam` through
+`@hanzo/iam` (`loginWithPassword`, `loginWithCode`, `signinPopup`, then
+`handleCallback`); it keeps no password and mints no token.
+
+- Needs `<IamProvider>` (peer `@hanzo/iam`) and `<AnalyticsProvider>` (peer
+  `@hanzo/event`) above it, `@hanzo/ui/onboarding.css` imported once, and the
+  host's `/auth/callback` route calling `completePopupSignin()` first (GitHub and
+  Google open in a popup that hands its code to the opener; a blocked popup falls
+  back to a redirect, after `onLeave`).
+- Props: `start` (`signup` | `login`), `offer` (default `dev`, `max-5x`), `api`
+  (default `https://api.hanzo.ai`), `brand`, `onDone(result)`, `onLeave`.
+  `result` is `{plan: 'free' | id, interval, created}`. A returning login skips
+  the plan step; a new account meets it at once, with "Skip — stay free (chat
+  only)" as prominent as the ways to pay.
+- Email sign-up is IAM's two-step: `POST /v1/iam/signup` asks for the emailed
+  code, `POST /v1/iam/verification-codes` sends it, the second signup carries it,
+  then the password signs in. The sixth digit of the code sends it.
+- Plans come from `@hanzo/plans`, replaced by the live `GET /v1/billing/plans`
+  rows when they answer (commerce charges from that catalog, so a price shown is
+  the price charged). A year is buyable only when the catalog sells it as a row
+  of its own; until then Annual is drawn disabled, never a price the card is not
+  charged. The card is Square's own frame (`@hanzo/pay/web`), charged by
+  `POST /v1/billing/subscribe/card` with an idempotency key; no amount is sent.
+- Which origins may send a credential is IAM's decision, so the component asks
+  first (`reachable`, a preflight) and, where IAM has refused this origin, draws
+  the providers and says the email form is not open, rather than a form that
+  cannot work.
+- Funnel events (names in `@hanzo/events`): `onboarding_viewed`,
+  `signup_submitted{method}`, `signup_completed`, `login_completed`,
+  `plan_viewed`, `plan_selected{plan,interval}`, `plan_skipped`,
+  `checkout_started`, `checkout_completed`, `checkout_failed{reason}`.
+
 ### Settings and catalogue pages — `@hanzo/ui/settings`, `@hanzo/ui/catalog`
 
 Lifted from hanzo.build's Settings and Customize so every surface draws them the

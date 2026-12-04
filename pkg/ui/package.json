@@ -1,8 +1,8 @@
 {
   "name": "@hanzo/ui",
-  "version": "8.27.23",
+  "version": "8.27.24",
   "type": "module",
-  "description": "Hanzo UI — the one canonical Hanzo component library, on @hanzo/gui + @hanzo/design. ONE substrate: every component renders through @hanzo/gui primitives, so the same import works on web, native (expo) and desktop (Tauri). Self-contained (theme.css), presentational, host-agnostic, clean-room.",
+  "description": "Hanzo UI \u2014 the one canonical Hanzo component library, on @hanzo/gui + @hanzo/design. ONE substrate: every component renders through @hanzo/gui primitives, so the same import works on web, native (expo) and desktop (Tauri). Self-contained (theme.css), presentational, host-agnostic, clean-room.",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -104,6 +104,13 @@
       "default": "./dist/masthead/nav.js"
     },
     "./masthead.css": "./dist/masthead.css",
+    "./onboarding": {
+      "types": "./dist/onboarding/index.d.ts",
+      "import": "./dist/onboarding/index.js",
+      "require": "./dist/onboarding/index.cjs",
+      "default": "./dist/onboarding/index.js"
+    },
+    "./onboarding.css": "./dist/onboarding.css",
     "./product": {
       "types": "./dist/product/index.d.ts",
       "import": "./dist/product/index.js",
@@ -279,7 +286,7 @@
     "NOTICE"
   ],
   "scripts": {
-    "build": "rm -rf dist dist-cjs && tsc -p tsconfig.build.json && tsc -p tsconfig.cjs.json --noCheck && mkdir -p dist/styles && node scripts/compose-theme.mjs && cp src/styles/motion.css dist/styles/motion.css && cp src/masthead/masthead.css dist/masthead.css && cp src/next.cjs dist/next.cjs && node scripts/postbuild.mjs && node scripts/gen-css.mjs",
+    "build": "rm -rf dist dist-cjs && tsc -p tsconfig.build.json && tsc -p tsconfig.cjs.json --noCheck && mkdir -p dist/styles && node scripts/compose-theme.mjs && cp src/styles/motion.css dist/styles/motion.css && cp src/masthead/masthead.css dist/masthead.css && cp src/onboarding/onboarding.css dist/onboarding.css && cp src/next.cjs dist/next.cjs && node scripts/postbuild.mjs && node scripts/gen-css.mjs",
     "clean": "rm -rf dist dist-cjs types",
     "gen:primitives": "node scripts/gen-primitives.mjs",
     "prepack": "pnpm run build",
@@ -301,10 +308,12 @@
     "@hanzo/design": "catalog:",
     "@hanzo/font": "catalog:",
     "@hanzo/logo": "catalog:",
+    "@hanzo/pay": "catalog:",
+    "@hanzo/plans": "catalog:",
     "@hanzo/products": "catalog:",
+    "@icons-pack/react-simple-icons": "catalog:",
     "react-native-svg": "catalog:",
-    "react-native-web": "catalog:",
-    "@icons-pack/react-simple-icons": "catalog:"
+    "react-native-web": "catalog:"
   },
   "peerDependencies": {
     "@hanzo/canvas": ">=0.2.3",
@@ -324,7 +333,9 @@
     "next-themes": ">=0",
     "react": ">=19.2.8",
     "react-dom": ">=19.2.8",
-    "react-hook-form": ">=7"
+    "react-hook-form": ">=7",
+    "@hanzo/iam": ">=0.21.18",
+    "@hanzo/event": ">=0.3.39"
   },
   "peerDependenciesMeta": {
     "@hanzo/canvas": {
@@ -350,13 +361,21 @@
     },
     "next-themes": {
       "optional": true
+    },
+    "@hanzo/iam": {
+      "optional": true
+    },
+    "@hanzo/event": {
+      "optional": true
     }
   },
   "devDependencies": {
     "@hanzo/cd": "workspace:*",
     "@hanzo/dashboard": "catalog:",
     "@hanzo/data": "catalog:",
+    "@hanzo/event": "catalog:",
     "@hanzo/gui": "catalog:",
+    "@hanzo/iam": "catalog:",
     "@hanzo/usage": "catalog:",
     "@hanzogui/animations-css": "catalog:",
     "@hanzogui/config": "catalog:",
