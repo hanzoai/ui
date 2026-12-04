@@ -28,7 +28,7 @@ export const AGENCY = 'https://hanzo.agency'
 export const HIPS = 'https://hips.hanzo.ai'
 export const MODELS = 'https://huggingface.co/zenlm'
 /** Where the community talks. */
-export const DISCORD = 'https://discord.gg/CJCyAsm9Vr'
+export const DISCORD = 'https://discord.gg/XthHQQj'
 
 /** hanzo.ai's own sign-in and sign-up. The app signs in on hanzo.ai, never on another host. */
 export const SIGNIN = '/login'
