@@ -26,6 +26,7 @@ import { useState } from 'react'
 import { Box } from './box'
 import { Section } from './gallery/section'
 import { Records } from './gallery/records'
+import { Mosaics } from './gallery/mosaic'
 import { Workbench } from './product/Workbench'
 import { Skeleton } from './product/Skeleton'
 import { ConnectionBadge } from './product/ConnectionBadge'
@@ -397,6 +398,8 @@ export const Gallery = () => (
         <ResizablePanel />
       </ResizablePanelGroup>
     </Section>
+
+    <Mosaics />
 
     <Section name="connection-badge">
       <ConnectionBadge method="OAuth" extra="acme/site" onDisconnect={() => {}} />

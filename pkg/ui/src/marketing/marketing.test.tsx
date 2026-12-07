@@ -40,6 +40,7 @@ import { Faq } from './Faq'
 import { Footer } from './Footer'
 import { Hero } from './Hero'
 import { Media } from './Media'
+import { Lede, Line } from './type'
 import { Plans } from './Plans'
 import { Feature, FeatureGrid, LogoRow, PageHeader, Quote, Section, Steps } from './blocks'
 import { charge, merged, money, saving, seats, way, type PlanRow } from './rows'
@@ -278,5 +279,95 @@ describe('TextLink', () => {
     const out = html(<TextLink href="/pricing">pricing</TextLink>)
     expect(out).toMatch(/<a[^>]*href="\/pricing"[^>]*data-slot="text-link"|<a[^>]*data-slot="text-link"[^>]*href="\/pricing"/)
     expect(out).toMatch(/_td-underline/)
+  })
+})
+
+import { Course, Mosaic, Slab, type Tracks } from './mosaic'
+
+describe('Mosaic, Course and Slab', () => {
+  /** The sheet gui writes with the markup: what each atomic class is. */
+  const sheet = (out: string) => out.match(/<style[^>]*>([\s\S]*?)<\/style>/)?.[1] ?? ''
+  const wide = (rule: string) => new RegExp(`@media \\(min-width: 896px\\)\\{[^}]*${rule}`)
+
+  it('stack a frame, rows and panes, each marked', () => {
+    const out = html(
+      <Mosaic>
+        <Course>
+          <Slab>a</Slab>
+        </Course>
+      </Mosaic>,
+    )
+    const at = (s: string) => out.indexOf(s)
+    expect(at('data-slot="mosaic"')).toBeLessThan(at('data-slot="course"'))
+    expect(at('data-slot="course"')).toBeLessThan(at('data-slot="slab"'))
+  })
+
+  it('frame the page by 6px and put 6px between rows', () => {
+    const out = html(<Mosaic />)
+    expect(out).toMatch(/data-slot="mosaic"[^>]*_pt-6px _pr-6px _pb-6px _pl-6px _gap-6px|data-slot="mosaic"[^>]*_gap-6px/)
+    expect(sheet(out)).toMatch(/_gap-6px\{gap:6px/)
+    for (const side of ['top', 'right', 'bottom', 'left']) expect(sheet(out)).toContain(`padding-${side}:6px`)
+  })
+
+  it('are one column with a 6px gap until 896px, and then a screen tall', () => {
+    const css = sheet(html(<Course />))
+    expect(css).toMatch(/display:grid/)
+    expect(css).toMatch(/grid-template-columns:1fr;/)
+    expect(css).toMatch(/gap:6px/)
+    expect(css).toMatch(wide('min-height:calc\\(100svh - 12px\\)'))
+    expect(css.replace(/@media[^{]*\{[^}]*\}\}/g, '')).not.toContain('100svh')
+  })
+
+  it.each<[Tracks, string]>([
+    ['whole', '1fr'],
+    ['halves', '1fr 1fr'],
+    ['fifths', '2fr 3fr'],
+    ['mast', 'max\\(392px, 25vw\\) 1fr'],
+  ])('divide the width as %s from 896px up: %s', (tracks, list) => {
+    expect(sheet(html(<Course tracks={tracks} />))).toMatch(wide(`grid-template-columns:${list};`))
+  })
+
+  it('round a pane with the large-surface corner, on the card ground with a hairline edge, inset 24 and then 65', () => {
+    const out = html(<Slab>a</Slab>)
+    const css = sheet(out)
+    expect(css).toContain('border-top-left-radius:var(--radius-xl)')
+    expect(css).toContain('background-color:var(--surface-card)')
+    expect(css).toContain('box-shadow:inset 0 0 0 1px var(--border)')
+    expect(css).toContain('padding-left:24px')
+    expect(css).toMatch(wide('padding-left:65px'))
+    expect(css).toContain('min-width:0px')
+  })
+
+  it('leave a media pane without inset and clip what is in it to the corner', () => {
+    const out = html(<Slab media>a</Slab>)
+    const classes = out.match(/data-slot="slab" class="([^"]*)"/)?.[1] ?? ''
+    expect(classes).toMatch(/_ox-hidden _oy-hidden/)
+    expect(classes).not.toMatch(/_p[trbl]-/)
+  })
+
+  it('take the element a caller names, and a caller’s own props over the defaults', () => {
+    const out = html(
+      <Mosaic render="main">
+        <Slab render="section" bg="var(--surface-card-emphasis)" />
+      </Mosaic>,
+    )
+    expect(out).toMatch(/<main[^>]*data-slot="mosaic"/)
+    expect(out).toMatch(/<section[^>]*data-slot="slab"/)
+    expect(sheet(out)).toContain('background-color:var(--surface-card-emphasis)')
+  })
+})
+
+describe('a statement', () => {
+  it('is one paragraph the type roles compose: the first sentence in primary ink, the rest in the lede’s secondary ink', () => {
+    const out = html(
+      <Lede>
+        <Line>First.</Line> Rest.
+      </Lede>,
+    )
+    expect(out.match(/<p[ >]/g)).toHaveLength(1)
+    expect(out).toMatch(/<p[^>]*data-slot="lede"[^>]*>.*<span[^>]*>First\.<\/span> Rest\./)
+    const css = out.match(/<style[^>]*>([\s\S]*?)<\/style>/)?.[1] ?? ''
+    expect(css).toContain('color:var(--ink)')
+    expect(css).toContain('color:var(--muted-foreground)')
   })
 })

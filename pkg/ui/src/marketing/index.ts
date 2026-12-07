@@ -16,6 +16,7 @@ export { Line, Display, Title, Eyebrow, Lede, Claim, type LineProps, type LineSi
 export { Action, Chip, More, type ControlProps } from './controls'
 export { Leaf, Cell, Lift, Reveal, Lattice, type SurfaceProps, type LatticeProps } from './surface'
 export { Pair, type PairProps } from './pair'
+export { Mosaic, Course, Slab, type MosaicProps, type CourseProps, type SlabProps, type Tracks } from './mosaic'
 export { Pager, type PagerProps } from './pager'
 export { Document, type DocumentProps } from './document'
 export { Run, type RunProps } from './run'

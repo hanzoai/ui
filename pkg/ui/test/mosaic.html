@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@hanzo/ui mosaic</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.process = { env: { NODE_ENV: 'development' } }
+      // The page as a host sets it: dark on :root, light under `.light`, and gui's
+      // own theme class beside it.
+      var light = new URLSearchParams(location.search).get('theme') === 'light'
+      document.documentElement.className = light ? 'light t_light' : 't_dark'
+    </script>
+    <script type="module" src="/test/mosaic.mount.tsx"></script>
+  </body>
+</html>

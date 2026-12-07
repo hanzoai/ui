@@ -416,6 +416,7 @@
     "test:responsive": "node scripts/responsive.mjs",
     "test:contain": "node scripts/contain.mjs",
     "test:corner": "node scripts/corner.mjs",
+    "test:mosaic": "node scripts/compose-theme.mjs && node scripts/mosaic.mjs",
     "test:consent": "node scripts/consent.mjs",
     "test:code": "node scripts/code.mjs",
     "test:composer": "node scripts/composer.mjs",
