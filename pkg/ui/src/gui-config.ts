@@ -692,12 +692,22 @@ const animations = createAnimations({
   tooltip: `${EASE} 400ms`,
 })
 
+/** The widths gui names are 640, 768, 1024; a page of side-by-side panes turns at
+ *  896 (56rem). `$wide` is that width, and it is placed between `md` and `lg` so a
+ *  caller's `$lg` still outranks it — gui reads a later key as the stronger. */
+function wide<M extends Record<string, unknown>>(media: M): M & { wide: { minWidth: 896 } } {
+  return Object.fromEntries(
+    Object.entries(media).flatMap(([key, query]) => (key === 'lg' ? [['wide', { minWidth: 896 }], [key, query]] : [[key, query]])),
+  ) as M & { wide: { minWidth: 896 } }
+}
+
 const base = {
   // The cast crosses pnpm's instance boundary, not a design boundary: the
   // driver package pins @hanzogui/web exactly while @hanzo/gui floats it, so
   // the two AnimationDriver types are the same shape from two installs.
   animations: animations as unknown as CreateGuiProps['animations'],
   ...defaultConfig,
+  media: wide(defaultConfig.media),
   settings: { ...defaultConfig.settings, shouldAddPrefersColorThemes: false },
   tokens: {
     ...defaultConfig.tokens,
@@ -870,7 +880,8 @@ type Ramp = Record<
 
 type Radius = Base['tokens']['radius']
 
-type Registered = Omit<Base, 'fonts' | 'themes' | 'animations' | 'tokens'> & {
+type Registered = Omit<Base, 'fonts' | 'themes' | 'animations' | 'tokens' | 'media'> & {
+  media: Base['media'] & { wide: { minWidth: 896 } }
   tokens: Omit<Base['tokens'], 'radius'> & { radius: Radius & Record<'xs' | '2xs', Radius['1']> }
   animations: typeof animations
   fonts: Base['fonts'] & { mono: Base['fonts']['body']; serif: Base['fonts']['body'] }
