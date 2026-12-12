@@ -2,12 +2,12 @@
 # platform.hanzo.ai.
 #
 # A library, not a container. Packages publish to npm from
-# .github/workflows/publish.yml when a version is ahead of npmjs — the only
+# .hanzo/workflows/publish.yml when a version is ahead of npmjs — the only
 # thing here allowed to reach npmjs.
 #
-# NO `test:` BLOCK. The gate is .github/workflows/cicd.yml: it tests the
+# NO `test:` BLOCK. The gate is .hanzo/workflows/cicd.yml: it tests the
 # packages a change touched and every package that depends on them, split
-# across parallel legs (.github/workflows/test.yml, which publish.yml runs for
+# across parallel legs (.hanzo/workflows/test.yml, which publish.yml runs for
 # what it releases), and the consumer suites only when what @hanzo/ui packs may
 # have changed. One serial job cannot hold that inside five minutes: @hanzo/ui's
 # 259 test files alone ran 657 s on six cores. cicd.yml calls the reusable with
