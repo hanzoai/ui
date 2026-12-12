@@ -378,3 +378,14 @@ describe("<AppIcon /> React component & @hanzo/products/icons re-exports", () =>
     expect(Object.keys(iconsMod.APP_ICON_DEFS)).toHaveLength(99)
   })
 })
+
+
+describe("Refined creative glyphs", () => {
+  it("uses a single cursor outline for Design and an un-underlined handwritten mark for eSign", () => {
+    expect(APP_ICON_DEFS.design.concept).toBe("Selection cursor")
+    expect(APP_ICON_DEFS.design.elements).toHaveLength(1)
+    expect(APP_ICON_DEFS.sign.concept).toBe("Handwritten cursive L without underline")
+    expect(APP_ICON_DEFS.sign.elements).toHaveLength(1)
+    expect(APP_ICON_DEFS.sign.elements[0].tag).toBe("path")
+  })
+})
