@@ -3,7 +3,7 @@
 import { useState, type FormEvent, type ReactNode } from 'react'
 import { useI18n } from '@hanzo/i18n/react'
 import { useIam } from '@hanzo/iam/react'
-import { SiGithub, SiGoogle } from '@icons-pack/react-simple-icons'
+import { SiGithub } from '@icons-pack/react-simple-icons'
 import { Heading, Paragraph } from '../backends/gui/layout'
 import { address, handoff, SIGNIN, type ProviderKind, type Way } from './handoff'
 import { SignInCard, type SignInCardProps } from './look'
@@ -81,6 +81,17 @@ type Mint = (params?: { additionalParams?: Record<string, string> }) => Promise<
 type Paint = SignInCardProps['background']
 
 const NAME: Record<ProviderKind, string> = { google: 'Google', github: 'GitHub' }
+
+function GoogleIcon() {
+  return (
+    <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#EA4335" d="M12 5.04c1.94 0 3.51.68 4.75 1.81l3.48-3.48C18.08 1.32 15.3 0 12 0 7.31 0 3.25 2.69 1.27 6.61l4.06 3.15C6.29 6.89 8.91 5.04 12 5.04Z" />
+      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58l3.76 2.91c2.2-2.02 3.66-5 3.66-8.73Z" />
+      <path fill="#FBBC05" d="M5.33 14.24A7.12 7.12 0 0 1 4.95 12c0-.78.14-1.53.38-2.24L1.27 6.61A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.27 5.39l4.06-3.15Z" />
+      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.76-2.91c-1.08.72-2.45 1.16-4.17 1.16-3.09 0-5.71-1.85-6.67-4.72l-4.06 3.15C3.25 21.31 7.31 24 12 24Z" />
+    </svg>
+  )
+}
 
 export function SignInPanel(props: SignInPanelProps) {
   return props.request ? <Panel {...props} mint={props.request} /> : <UnderProvider {...props} />
@@ -162,7 +173,7 @@ function Panel({
             <div data-signin-pair="">
               {providers.map((p) => (
                 <button key={p} data-signin-btn="" type="button" disabled={busy !== null} onClick={() => void leave(p, { kind: 'provider', provider: p })}>
-                  {p === 'google' ? <SiGoogle size={17} aria-hidden /> : <SiGithub size={17} aria-hidden />}
+                  {p === 'google' ? <GoogleIcon /> : <SiGithub size={17} aria-hidden />}
                   {t('Continue with {provider}', { provider: NAME[p] })}
                 </button>
               ))}

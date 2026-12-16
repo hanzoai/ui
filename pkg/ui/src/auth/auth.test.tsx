@@ -34,6 +34,9 @@ describe('SignIn', () => {
     const out = html(<SignIn site="Hanzo" />)
     expect(out).toContain('Log in to Hanzo')
     expect(out).toContain('Continue with Google')
+    for (const fill of ['#EA4335', '#4285F4', '#FBBC05', '#34A853']) {
+      expect(out).toContain(`fill="${fill}"`)
+    }
     expect(out).toContain('Continue with GitHub')
     expect(out).not.toContain('hanzo.id')
     expect(out).not.toMatch(/class="[^"]*\bhz-/)

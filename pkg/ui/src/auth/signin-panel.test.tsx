@@ -86,6 +86,10 @@ describe('SignInPanel', () => {
     const html = renderToStaticMarkup(wrap(<SignInPanel title="Sign in to Hanzo Team" line="Channels, agents and issues." />))
     expect(html).toContain('Sign in to Hanzo Team')
     expect(html).toMatch(/data-signin-pair="">(?:(?!<\/div>).)*Continue with Google(?:(?!<\/div>).)*Continue with GitHub/)
+    // Official 4-color Google "G" SVG marks (matching hanzo.ai/login).
+    for (const fill of ['#EA4335', '#4285F4', '#FBBC05', '#34A853']) {
+      expect(html).toContain(`fill="${fill}"`)
+    }
     expect(html).toContain('Continue with email')
     // The address field opens on a press, as on hanzo.app; nothing asks for a password.
     expect(html).not.toContain('type="email"')
