@@ -26,6 +26,15 @@ describe('Message, a user turn', () => {
     expect(host.querySelector('[data-bubble="true"]')?.textContent).toBe('hello')
   })
 
+  it('fills the bubble with $raised, not the $hover state ground', () => {
+    // gui encodes the token in the class (`_bg-<token>`). At `$hover` (white
+    // 6% over the dark page) the bubble outline nearly disappears on black
+    // in dark mode - hanzoai/desktop#60; `$raised` is the next surface rung.
+    const bubble = dom(<Message role="user">hello</Message>).querySelector('[data-bubble="true"]')!
+    expect(bubble.className).toContain('_bg-raised')
+    expect(bubble.className).not.toContain('_bg-hover')
+  })
+
   it('puts its actions below the bubble, not inside it', () => {
     const host = dom(
       <Message role="user" actions={<button type="button">Copy</button>}>
