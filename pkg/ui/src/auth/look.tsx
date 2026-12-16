@@ -63,7 +63,12 @@ const STRONG = 'var(--border-strong,var(--bound))'
 const INK = 'var(--foreground,var(--ink))'
 const MUTE = 'var(--muted-foreground,var(--quiet))'
 const FONT = 'var(--font-sans,Zen,system-ui,sans-serif)'
-const LIFT = 'transform .2s cubic-bezier(.16,1,.3,1),border-color .2s,background-color .2s,opacity .2s'
+const LIFT = 'transform .2s cubic-bezier(.16,1,.3,1),border-color .2s,background-color .2s,box-shadow .18s ease,opacity .2s'
+const FOCUS_INK = 'var(--foreground,var(--ink,#fafafa))'
+const FOCUS_BAD = 'var(--destructive,#e5484d)'
+const FOCUS_GLOW = `border-color:color-mix(in srgb,${FOCUS_INK} 32%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,${FOCUS_INK} 14%,transparent),0 0 14px color-mix(in srgb,${FOCUS_INK} 10%,transparent);transition:border-color .18s ease,box-shadow .18s ease`
+const FOCUS_BAD_GLOW = `border-color:color-mix(in srgb,${FOCUS_BAD} 55%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,${FOCUS_BAD} 24%,transparent),0 0 14px color-mix(in srgb,${FOCUS_BAD} 16%,transparent);transition:border-color .18s ease,box-shadow .18s ease`
+const CTRL_GLOW = `outline:none;box-shadow:0 0 0 1px color-mix(in srgb,${FOCUS_INK} 22%,transparent),0 0 12px color-mix(in srgb,${FOCUS_INK} 12%,transparent)`
 
 /**
  * Weight enough to outrank gui's atomic classes on this library's own controls,
@@ -107,8 +112,11 @@ export const SIGNIN_STYLE =
   `${AT} ${GROUP}{border-radius:14px;background-color:${FILL}}` +
   `${AT} ${GROUP}:not([data-focused]):not([data-invalid]){border-color:${EDGE}}` +
   `${AT} [data-signin-field]::placeholder{color:${MUTE}}` +
-  `${AT} [data-signin-field]:focus-visible,${AT} ${INPUT}:not([aria-invalid="true"]):focus-visible{border-color:${STRONG};box-shadow:0 0 0 2px var(--ring,${STRONG})}` +
-  `${AT} ${GROUP}[data-focused]:not([data-invalid]){border-color:${STRONG}}` +
+  `${AT} [data-signin-field],${AT} ${INPUT},${AT} ${GROUP}{transition:border-color .18s ease,box-shadow .18s ease}` +
+  `${AT} [data-signin-field]:focus,${AT} [data-signin-field]:focus-visible,${AT} input[data-slot="input"]${OVER}:focus,${AT} input[data-slot="input"]${OVER}:focus-visible,${AT} ${GROUP}[data-focused],${AT} ${GROUP}:focus-within{outline:none}` +
+  `${AT} [data-signin-field]:not([aria-invalid="true"]):focus,${AT} [data-signin-field]:not([aria-invalid="true"]):focus-visible,${AT} ${INPUT}:not([aria-invalid="true"]):focus,${AT} ${INPUT}:not([aria-invalid="true"]):focus-visible,${AT} ${GROUP}[data-focused]:not([data-invalid]),${AT} ${GROUP}:focus-within:not([data-invalid]){${FOCUS_GLOW}}` +
+  `${AT} [data-signin-field][aria-invalid="true"]:focus,${AT} [data-signin-field][aria-invalid="true"]:focus-visible,${AT} ${INPUT}[aria-invalid="true"]:focus,${AT} ${INPUT}[aria-invalid="true"]:focus-visible,${AT} ${GROUP}[data-invalid][data-focused],${AT} ${GROUP}[data-invalid]:focus-within{${FOCUS_BAD_GLOW}}` +
+  `${AT} [data-signin-btn]:focus-visible,${AT} ${ACTION}:focus-visible,${AT} a${OVER}:focus-visible{${CTRL_GLOW}}` +
   `${AT} [data-signin-wrong]{margin:0;font-size:13px;color:var(--destructive,#e5484d)}` +
   `${AT} [data-signin-quiet]{margin:0;font-size:13px;color:${MUTE}}` +
   `${AT} [data-signin-quiet] button{padding:0;border:0;background:none;color:${INK};font:inherit;cursor:pointer}` +

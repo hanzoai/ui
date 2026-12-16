@@ -250,4 +250,15 @@ describe('SignInCard', () => {
     const columns = [...SIGNIN_STYLE.matchAll(/\[data-signin-pair\]\{[^}]*grid-template-columns:([^;}]+)/g)].map((m) => m[1])
     expect(columns).toEqual(['repeat(2,minmax(0,1fr))', 'minmax(0,1fr)'])
   })
+
+  it('replaces thick solid focus rings with subtle hairline and diffused glow across inputs, actions, and links', () => {
+    expect(SIGNIN_STYLE).not.toContain('box-shadow:0 0 0 2px var(--ring')
+    expect(SIGNIN_STYLE).toContain('outline:none')
+    expect(SIGNIN_STYLE).toContain('color-mix(in srgb,var(--foreground,var(--ink,#fafafa)) 32%,transparent)')
+    expect(SIGNIN_STYLE).toContain('0 0 14px color-mix(in srgb,var(--foreground,var(--ink,#fafafa)) 10%,transparent)')
+    expect(SIGNIN_STYLE).toContain('color-mix(in srgb,var(--destructive,#e5484d) 55%,transparent)')
+    expect(SIGNIN_STYLE).toContain('[data-signin] [data-signin-btn]:focus-visible')
+    expect(SIGNIN_STYLE).toContain('[data-signin] a:not(#_):focus-visible')
+    expect(SIGNIN_STYLE).toContain('0 0 12px color-mix(in srgb,var(--foreground,var(--ink,#fafafa)) 12%,transparent)')
+  })
 })
