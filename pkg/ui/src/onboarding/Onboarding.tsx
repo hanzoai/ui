@@ -178,7 +178,7 @@ export function Onboarding({ site = 'Hanzo', api = API, track, onDone, onAsk, te
 
   if (view === 'pro') {
     return (
-      <Page site={site} title={t('Do more with Hanzo Pro')} width={340}>
+      <Page site={site} title={t('Do more with Hanzo Pro')} width={340} progress={33}>
         {wrong ? <Paragraph size="$2" color="$quiet" text="center" m={0}>{t(wrong)}</Paragraph> : null}
         <Pro
           interval={interval}
@@ -203,7 +203,7 @@ export function Onboarding({ site = 'Hanzo', api = API, track, onDone, onAsk, te
 
   if (view === 'use') {
     return (
-      <Page site={site} title={t('How are you planning to use {site}?', { site })} center width={720}>
+      <Page site={site} title={t('How are you planning to use {site}?', { site })} center width={720} progress={50}>
         <UseCards
           onPick={(use) => {
             track?.('usage_selected', { use })
@@ -220,7 +220,7 @@ export function Onboarding({ site = 'Hanzo', api = API, track, onDone, onAsk, te
 
   if (view === 'plans') {
     return (
-      <Page site={site} title={t('Plans that grow with you')} width={1140} back={open === 'plans' ? onClose : () => setView('pro')}>
+      <Page site={site} title={t('Plans that grow with you')} width={1140} back={open === 'plans' ? onClose : () => setView('pro')} progress={50}>
         <Plans
           interval={interval}
           setInterval={(i) => {
@@ -248,6 +248,7 @@ export function Onboarding({ site = 'Hanzo', api = API, track, onDone, onAsk, te
         site={site}
         title={t('Let’s create your team')}
         start
+        progress={67}
         back={open === 'team' && onClose ? onClose : () => setView('use')}
         lede={`${t('Team plans are best for groups up to {n} people.', { n: 150 })} ${t('Choose a team name that invited members will easily recognize.')}`}
       >
@@ -273,6 +274,7 @@ export function Onboarding({ site = 'Hanzo', api = API, track, onDone, onAsk, te
         title={t('Choose your seats and plan')}
         lede={`${t('Team plans have a minimum of {n} seats.', { n: MIN_SEATS })} ${t('Pick your seat types below')}`}
         start
+        progress={85}
         back={() => setView('team')}
       >
         <Seats
@@ -305,6 +307,7 @@ export function Onboarding({ site = 'Hanzo', api = API, track, onDone, onAsk, te
         title={t('Talk to our sales team')}
         lede={`${t('For {n} or more people.', { n: ENTERPRISE_FROM })} ${t('Pooled usage, advanced admin and security controls.')}`}
         start
+        progress={85}
         back={() => setView('use')}
       >
         <Enterprise

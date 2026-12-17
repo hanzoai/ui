@@ -9,6 +9,7 @@ import { Button } from '../backends/gui/button'
 import { Card, CardContent } from '../backends/gui/card'
 import { mirror } from '../backends/gui/dir'
 import { Heading, Paragraph, SizableText, XStack, YStack } from '../backends/gui/layout'
+import { Progress } from '../backends/gui/progress'
 import { Spinner } from '../backends/gui/spinner'
 import { ToggleGroup, ToggleGroupItem } from '../backends/gui/toggle-group'
 import type { Interval } from './plans'
@@ -39,6 +40,7 @@ export function Page({
   start,
   busy,
   foot,
+  progress,
 }: {
   site: string
   title: string
@@ -52,11 +54,18 @@ export function Page({
   busy?: boolean
   /** A quiet line under the screen: who the email is, a way out. */
   foot?: ReactNode
+  /** Overall onboarding completion (0–100); renders 3 thin horizontal slits pinned to the top edge. */
+  progress?: number
 }) {
   const { t } = useI18n()
   const brand = useContext(Brand)
   return (
-    <YStack render={brand ? 'main' : 'div'} aria-busy={busy || undefined} bg="$background" minH="100vh" items="center" justify={center ? 'center' : 'flex-start'} gap="$4" pt={center ? 96 : 28} pb={96} px="$4">
+    <YStack render={brand ? 'main' : 'div'} aria-busy={busy || undefined} bg="$background" minH="100dvh" width="100%" items="center" justify={center ? 'center' : 'flex-start'} gap="$4" pt={center ? 96 : 28} pb={96} px="$4">
+      {typeof progress === 'number' ? (
+        <YStack position="fixed" t={0} l={0} r={0} z={1000} pointerEvents="none">
+          <Progress value={progress} segments={3} size="sm" aria-label={t('Onboarding progress')} />
+        </YStack>
+      ) : null}
       {back ? (
         <Button type="button" variant="ghost" size="icon-lg" aria-label={t('Back')} position="absolute" t={20} insetInlineStart={20} rounded="$10" onClick={back}>
           <ArrowLeft {...mirror} size={18} />

@@ -83,7 +83,7 @@ export function ChatOnboarding({ site = 'Hanzo', api = API, track, onDone, priva
 
   if (at === 'notice') {
     return (
-      <Page site={site} title={t('Before your first chat')} lede={t('A few things to know, plus one setting to review')} center width={512}>
+      <Page site={site} title={t('Before your first chat')} lede={t('A few things to know, plus one setting to review')} center width={512} progress={33}>
         <Panel label={t('Before your first chat')}>
           <Row icon={<EyeOff size={20} />}>
             <b>{t('Ad-free chats:')}</b>
@@ -132,7 +132,7 @@ export function ChatOnboarding({ site = 'Hanzo', api = API, track, onDone, priva
       }
     }
     return (
-      <Page site={site} title={t('What’s your name?')} lede={t('So {site} knows what to call you.', { site })} center>
+      <Page site={site} title={t('What’s your name?')} lede={t('So {site} knows what to call you.', { site })} center progress={67}>
         <YStack render={<form onSubmit={submit} noValidate />} gap="$4" items="stretch">
           <Field gap="$2">
             <Input name="name" autoComplete="name" aria-label={t('Your name')} value={name} onChangeText={setName} placeholder={t('Your name')} height={48} autoFocus />
@@ -157,7 +157,7 @@ export function ChatOnboarding({ site = 'Hanzo', api = API, track, onDone, priva
     onDone({ prompt, role: chosen.role })
   }
   return (
-    <Page site={site} title={t(ROLES_TITLE)} lede={t(ROLES_SUBTITLE)} center width={450}>
+    <Page site={site} title={t(ROLES_TITLE)} lede={t(ROLES_SUBTITLE)} center width={450} progress={100}>
       <Select
         value={role}
         onValueChange={(v: string) => {

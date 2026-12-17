@@ -27,38 +27,51 @@ const html = (node: React.ReactNode) =>
 const tag = (markup: string, slot: string) => markup.match(new RegExp(`<[a-z0-9]+[^>]*data-slot="${slot}"[^>]*>`))?.[0] ?? ''
 
 describe('Progress', () => {
-  it('pill, the default, is the bar it always was', () => {
+  it('line, the default, is a crisp 4px square-ended horizontal slit on the edge track with ink fill', () => {
     const markup = html(<Progress value={40} />)
     const track = tag(markup, 'progress')
-    expect(track).toContain('data-variant="pill"')
-    expect(track).toMatch(/_height-8px/)
+    expect(track).toContain('data-variant="line"')
+    expect(track).toMatch(/_height-4px/)
     expect(track).toMatch(/_bg-edge/)
-    expect(tag(markup, 'progress-indicator')).toMatch(/_bg-soft/)
-  })
-
-  it('line: square ends, no track, the ink as fill, its width the value', () => {
-    const markup = html(<Progress value={40} variant="line" />)
-    const track = tag(markup, 'progress')
-    expect(track).toMatch(/_bg-transparent/)
     expect(track).toMatch(/_btlr-0px/)
     const bar = tag(markup, 'progress-indicator')
     expect(bar).toMatch(/_bg-ink/)
     expect(bar).toMatch(/style="width:40%/)
   })
 
-  it('line: a value strictly between 0 and 100 never draws narrower than min(12px, 50%)', () => {
-    expect(tag(html(<Progress value={1} variant="line" />), 'progress-indicator')).toMatch(/_minW-min12px/)
-    expect(tag(html(<Progress value={0} variant="line" />), 'progress-indicator')).not.toMatch(/_minW-min12px/)
+  it('line: sm is 3px; trackless and round ends on request', () => {
+    const track = tag(html(<Progress value={50} size="sm" track={false} />), 'progress')
+    expect(track).toMatch(/_height-3px/)
+    expect(track).toMatch(/_bg-transparent/)
+    const rounded = tag(html(<Progress value={50} size="sm" ends="round" />), 'progress')
+    expect(rounded).not.toMatch(/_btlr-0px/)
   })
 
-  it('line: sm is 6px; round ends and a track on request', () => {
-    const track = tag(html(<Progress value={50} variant="line" size="sm" ends="round" track />), 'progress')
-    expect(track).toMatch(/_height-6px/)
+  it('segments={3} renders 3 horizontal square slits that fill continuously by percentage', () => {
+    const markup = html(<Progress value={50} segments={3} size="sm" />)
+    const root = tag(markup, 'progress')
+    expect(root).toContain('role="progressbar"')
+    expect(root).toContain('aria-valuenow="50"')
+    expect(root).toContain('data-segments="3"')
+    const segments = markup.match(/data-slot="progress-segment"/g) ?? []
+    expect(segments).toHaveLength(3)
+    const widths = [...markup.matchAll(/data-slot="progress-indicator"[^>]*style="width:([\d.]+)%/g)].map((m) => Number(m[1]))
+    expect(widths).toHaveLength(3)
+    expect(widths[0]).toBeCloseTo(100, 1)
+    expect(widths[1]).toBeCloseTo(50, 1)
+    expect(widths[2]).toBeCloseTo(0, 1)
+  })
+
+  it('pill is still available when explicitly requested', () => {
+    const markup = html(<Progress value={40} variant="pill" />)
+    const track = tag(markup, 'progress')
+    expect(track).toContain('data-variant="pill"')
     expect(track).toMatch(/_bg-edge/)
+    expect(tag(markup, 'progress-indicator')).toMatch(/_bg-soft/)
   })
 
   it('null sweeps a quarter-width bar on either shape, and the bar says it is indeterminate', () => {
-    for (const variant of ['pill', 'line'] as const) {
+    for (const variant of ['line', 'pill'] as const) {
       const markup = html(<Progress value={null} variant={variant} />)
       const bar = tag(markup, 'progress-indicator')
       expect(bar).toContain('data-motion="sweep"')
@@ -68,7 +81,7 @@ describe('Progress', () => {
   })
 
   it('a caller’s height still wins, as UsageMeter’s 4px does', () => {
-    expect(tag(html(<Progress value={10} height={4} />), 'progress')).toMatch(/_height-4px/)
+    expect(tag(html(<Progress value={10} height={2} />), 'progress')).toMatch(/_height-2px/)
   })
 })
 

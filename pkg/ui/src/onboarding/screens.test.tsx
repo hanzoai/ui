@@ -37,6 +37,12 @@ describe('Page', () => {
     expect(html(<Page site="Hanzo" title="x" back={noop} />)).toContain('aria-label="Back"')
     expect(html(<Page site="Hanzo" title="x" />)).not.toContain('aria-label="Back"')
   })
+
+  it('draws 3 thin horizontal slits at the top when progress is passed', () => {
+    const out = html(<Page site="Hanzo" title="x" progress={67} />)
+    expect(out).toContain('data-segments="3"')
+    expect(out.match(/data-slot="progress-segment"/g)).toHaveLength(3)
+  })
 })
 
 describe('use', () => {
