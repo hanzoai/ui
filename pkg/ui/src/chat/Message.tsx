@@ -100,6 +100,10 @@ export function Message({
   const mine = role === 'user'
   // A user turn is a tight bubble: no dead row inside it. Its actions sit
   // outside, below it, so a hidden row never leaves a gap at the bottom.
+  // The fill is `$raised`, not `$hover`: hover is a state ground (white 6%
+  // over the dark page), and a bubble at rest must still read as a bubble
+  // on black - at `$hover` its outline nearly disappears in dark mode
+  // (hanzoai/desktop#60). A caller can still override it through `body`.
   if (mine)
     return (
       <XStack
@@ -114,7 +118,7 @@ export function Message({
         {...props}
       >
         <YStack items="flex-end" maxW="85%" gap="$1">
-          <YStack {...slot('message-body')} data-bubble="true" gap="$2" bg="$hover" rounded={9999} px="$3.5" py="$2" {...body}>
+          <YStack {...slot('message-body')} data-bubble="true" gap="$2" bg="$raised" rounded={9999} px="$3.5" py="$2" {...body}>
             {ink(children)}
             {busy ? <Caret /> : null}
           </YStack>
